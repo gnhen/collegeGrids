@@ -295,7 +295,7 @@
                   "5.6",
                   "0",
                   "1",
-                  "27.1"
+                  "26.8"
                 ]
               },
               {
@@ -2242,7 +2242,7 @@
                   "4.7",
                   "0",
                   "0",
-                  "6.6"
+                  "6.8"
                 ]
               }
             ],
@@ -22086,7 +22086,7 @@
     {
       "provider": {
         "id": "100",
-        "name": "DraftKings",
+        "name": "Draft Kings",
         "priority": 1,
         "logos": [
           {
@@ -22137,7 +22137,7 @@
             "home",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
           ],
           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34999602%3Foutcomes%3D0ML87191386_1",
           "text": "Home Bet",
@@ -22151,7 +22151,7 @@
             "away",
             "desktop",
             "bets",
-            "draftkings"
+            "draft-kings"
           ],
           "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34999602%3Foutcomes%3D0ML87191386_3",
           "text": "Away Bet",
@@ -22410,6 +22410,456 @@
       "records": []
     }
   ],
+  "scoringPlays": [
+    {
+      "id": "401862836204",
+      "type": {
+        "id": "68",
+        "text": "Rushing Touchdown",
+        "abbreviation": "TD"
+      },
+      "text": "A'Marion Peterson 1 Yd Run (Michael Petro Kick)",
+      "awayScore": 7,
+      "homeScore": 0,
+      "period": {
+        "number": 2
+      },
+      "clock": {
+        "value": 839.0,
+        "displayValue": "13:59"
+      },
+      "team": {
+        "id": "2636",
+        "uid": "s:20~l:23~t:2636",
+        "displayName": "UTSA Roadrunners",
+        "abbreviation": "UTSA",
+        "links": [
+          {
+            "href": "https://www.espn.com/college-football/team/_/id/2636/utsa-roadrunners",
+            "text": "Clubhouse"
+          },
+          {
+            "href": "https://www.espn.com/college-football/team/schedule/_/id/2636",
+            "text": "Schedule"
+          }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+        "logos": [
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "default"
+            ],
+            "lastUpdated": "2025-12-23T22:08Z"
+          },
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2636.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "dark"
+            ],
+            "lastUpdated": "2025-12-23T22:08Z"
+          }
+        ]
+      },
+      "scoringType": {
+        "name": "touchdown",
+        "displayName": "Touchdown",
+        "abbreviation": "TD"
+      }
+    },
+    {
+      "id": "401862836211",
+      "type": {
+        "id": "39",
+        "text": "Fumble Return Touchdown",
+        "abbreviation": "TD"
+      },
+      "text": "Jamel Hardy Jr. 0 Yd Fumble Return (Michael Petro Kick)",
+      "awayScore": 14,
+      "homeScore": 0,
+      "period": {
+        "number": 2
+      },
+      "clock": {
+        "value": 824.0,
+        "displayValue": "13:44"
+      },
+      "team": {
+        "id": "2636",
+        "uid": "s:20~l:23~t:2636",
+        "displayName": "UTSA Roadrunners",
+        "abbreviation": "UTSA",
+        "links": [
+          {
+            "href": "https://www.espn.com/college-football/team/_/id/2636/utsa-roadrunners",
+            "text": "Clubhouse"
+          },
+          {
+            "href": "https://www.espn.com/college-football/team/schedule/_/id/2636",
+            "text": "Schedule"
+          }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+        "logos": [
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "default"
+            ],
+            "lastUpdated": "2025-12-23T22:08Z"
+          },
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2636.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "dark"
+            ],
+            "lastUpdated": "2025-12-23T22:08Z"
+          }
+        ]
+      },
+      "scoringType": {
+        "name": "touchdown",
+        "displayName": "Touchdown",
+        "abbreviation": "TD"
+      }
+    },
+    {
+      "id": "401862836271",
+      "type": {
+        "id": "68",
+        "text": "Rushing Touchdown",
+        "abbreviation": "TD"
+      },
+      "text": "Rod Robinson II 11 Yd Run (Jonah Delange Kick)",
+      "awayScore": 14,
+      "homeScore": 7,
+      "period": {
+        "number": 2
+      },
+      "clock": {
+        "value": 478.0,
+        "displayValue": "7:58"
+      },
+      "team": {
+        "id": "5",
+        "uid": "s:20~l:23~t:5",
+        "displayName": "UAB Blazers",
+        "abbreviation": "UAB",
+        "links": [
+          {
+            "href": "https://www.espn.com/college-football/team/_/id/5/uab-blazers",
+            "text": "Clubhouse"
+          },
+          {
+            "href": "https://www.espn.com/college-football/team/schedule/_/id/5",
+            "text": "Schedule"
+          }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
+        "logos": [
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "default"
+            ],
+            "lastUpdated": "2026-07-01T04:35Z"
+          },
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/5.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "dark"
+            ],
+            "lastUpdated": "2026-07-01T04:34Z"
+          }
+        ]
+      },
+      "scoringType": {
+        "name": "touchdown",
+        "displayName": "Touchdown",
+        "abbreviation": "TD"
+      }
+    },
+    {
+      "id": "401862836376",
+      "type": {
+        "id": "68",
+        "text": "Rushing Touchdown",
+        "abbreviation": "TD"
+      },
+      "text": "Rod Robinson II 1 Yd Run (Jonah Delange Kick)",
+      "awayScore": 14,
+      "homeScore": 14,
+      "period": {
+        "number": 2
+      },
+      "clock": {
+        "value": 41.0,
+        "displayValue": "0:41"
+      },
+      "team": {
+        "id": "5",
+        "uid": "s:20~l:23~t:5",
+        "displayName": "UAB Blazers",
+        "abbreviation": "UAB",
+        "links": [
+          {
+            "href": "https://www.espn.com/college-football/team/_/id/5/uab-blazers",
+            "text": "Clubhouse"
+          },
+          {
+            "href": "https://www.espn.com/college-football/team/schedule/_/id/5",
+            "text": "Schedule"
+          }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
+        "logos": [
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "default"
+            ],
+            "lastUpdated": "2026-07-01T04:35Z"
+          },
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/5.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "dark"
+            ],
+            "lastUpdated": "2026-07-01T04:34Z"
+          }
+        ]
+      },
+      "scoringType": {
+        "name": "touchdown",
+        "displayName": "Touchdown",
+        "abbreviation": "TD"
+      }
+    },
+    {
+      "id": "401862836478",
+      "type": {
+        "id": "59",
+        "text": "Field Goal Good",
+        "abbreviation": "FG"
+      },
+      "text": "Michael Petro 26 Yd Field Goal  ",
+      "awayScore": 17,
+      "homeScore": 14,
+      "period": {
+        "number": 3
+      },
+      "clock": {
+        "value": 571.0,
+        "displayValue": "9:31"
+      },
+      "team": {
+        "id": "2636",
+        "uid": "s:20~l:23~t:2636",
+        "displayName": "UTSA Roadrunners",
+        "abbreviation": "UTSA",
+        "links": [
+          {
+            "href": "https://www.espn.com/college-football/team/_/id/2636/utsa-roadrunners",
+            "text": "Clubhouse"
+          },
+          {
+            "href": "https://www.espn.com/college-football/team/schedule/_/id/2636",
+            "text": "Schedule"
+          }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+        "logos": [
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "default"
+            ],
+            "lastUpdated": "2025-12-23T22:08Z"
+          },
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2636.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "dark"
+            ],
+            "lastUpdated": "2025-12-23T22:08Z"
+          }
+        ]
+      },
+      "scoringType": {
+        "name": "field-goal",
+        "displayName": "Field Goal",
+        "abbreviation": "FG"
+      }
+    },
+    {
+      "id": "401862836601",
+      "type": {
+        "id": "20",
+        "text": "Safety",
+        "abbreviation": "SF"
+      },
+      "text": "Team Safety ",
+      "awayScore": 19,
+      "homeScore": 14,
+      "period": {
+        "number": 4
+      },
+      "clock": {
+        "value": 812.0,
+        "displayValue": "13:32"
+      },
+      "team": {
+        "id": "2636",
+        "uid": "s:20~l:23~t:2636",
+        "displayName": "UTSA Roadrunners",
+        "abbreviation": "UTSA",
+        "links": [
+          {
+            "href": "https://www.espn.com/college-football/team/_/id/2636/utsa-roadrunners",
+            "text": "Clubhouse"
+          },
+          {
+            "href": "https://www.espn.com/college-football/team/schedule/_/id/2636",
+            "text": "Schedule"
+          }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+        "logos": [
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "default"
+            ],
+            "lastUpdated": "2025-12-23T22:08Z"
+          },
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2636.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "dark"
+            ],
+            "lastUpdated": "2025-12-23T22:08Z"
+          }
+        ]
+      },
+      "scoringType": {
+        "name": "safety",
+        "displayName": "Safety",
+        "abbreviation": "SF"
+      }
+    },
+    {
+      "id": "401862836667",
+      "type": {
+        "id": "59",
+        "text": "Field Goal Good",
+        "abbreviation": "FG"
+      },
+      "text": "Jonah Delange 39 Yd Field Goal  ",
+      "awayScore": 19,
+      "homeScore": 17,
+      "period": {
+        "number": 4
+      },
+      "clock": {
+        "value": 576.0,
+        "displayValue": "9:36"
+      },
+      "team": {
+        "id": "5",
+        "uid": "s:20~l:23~t:5",
+        "displayName": "UAB Blazers",
+        "abbreviation": "UAB",
+        "links": [
+          {
+            "href": "https://www.espn.com/college-football/team/_/id/5/uab-blazers",
+            "text": "Clubhouse"
+          },
+          {
+            "href": "https://www.espn.com/college-football/team/schedule/_/id/5",
+            "text": "Schedule"
+          }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
+        "logos": [
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "default"
+            ],
+            "lastUpdated": "2026-07-01T04:35Z"
+          },
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/5.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "dark"
+            ],
+            "lastUpdated": "2026-07-01T04:34Z"
+          }
+        ]
+      },
+      "scoringType": {
+        "name": "field-goal",
+        "displayName": "Field Goal",
+        "abbreviation": "FG"
+      }
+    }
+  ],
   "news": {
     "header": "NCAAF News",
     "link": {
@@ -22427,406 +22877,25 @@
     },
     "articles": [
       {
-        "id": 50691098,
-        "nowId": "1-50691098",
-        "contentKey": "50691098-1-5-1",
-        "dataSourceIdentifier": "e9c709275269f",
-        "type": "HeadlineNews",
-        "headline": "Jake Dickert: Wake Forest 'undersold' with only one player on All-ACC first team",
-        "description": "Wake Forest coach Jake Dickert bristled on Friday when asked about his Demon Deacons placing only one player on the All-ACC first team after his squad finished second in the conference.",
-        "lastModified": "2026-12-05T13:33:40Z",
-        "published": "2026-12-05T13:33:40Z",
-        "images": [
-          {
-            "dataSourceIdentifier": "4fa16a6957b7a",
-            "id": 50373333,
-            "type": "header",
-            "name": "jake dickert [600x400]",
-            "credit": "Cory Knowlton/ISI Photos/ISI Photos via Getty Images",
-            "height": 400,
-            "width": 600,
-            "url": "https://a.espncdn.com/photo/2026/1103/r1740786_600x400_3-2.jpg"
-          }
-        ],
-        "categories": [
-          {
-            "id": 9571,
-            "type": "league",
-            "uid": "s:20~l:23",
-            "guid": "0f8e3d42-fa27-3f60-9e8d-276e4892f50e",
-            "description": "NCAA Football",
-            "sportId": 23,
-            "leagueId": 23,
-            "league": {
-              "id": 23,
-              "description": "NCAA Football",
-              "abbreviation": "NCAAF",
-              "links": {
-                "mobile": {
-                  "leagues": {
-                    "href": "https://www.espn.com/college-football/"
-                  }
-                },
-                "web": {
-                  "leagues": {
-                    "href": "https://www.espn.com/college-football/"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 1064,
-            "type": "team",
-            "uid": "s:20~l:23~t:154",
-            "guid": "f6a988be-475f-6cad-3569-47b6803c25cb",
-            "description": "Wake Forest Demon Deacons",
-            "sportId": 23,
-            "teamId": 154,
-            "team": {
-              "id": 154,
-              "description": "Wake Forest Demon Deacons",
-              "abbreviation": "WAKE",
-              "shortDisplayName": "Wake Forest",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 154,
-            "type": "team",
-            "guid": "877f20e8-720c-32d3-a900-8f7960900cfa",
-            "description": "Wake Forest University",
-            "sportId": 3170,
-            "teamId": 154,
-            "team": {
-              "id": 154,
-              "description": "Wake Forest University",
-              "abbreviation": "Wake Forest",
-              "shortDisplayName": "Wake Forest"
-            }
-          },
-          {
-            "id": 409224,
-            "type": "topic",
-            "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-            "description": "news",
-            "sportId": 0,
-            "topicId": 781
-          }
-        ],
-        "links": {
-          "api": {
-            "self": {
-              "href": "https://content.core.api.espn.com/v1/sports/news/50691098"
-            }
-          },
-          "app": {
-            "sportscenter": {
-              "href": "sportscenter://x-callback-url/showStory?uid=50691098"
-            }
-          },
-          "mobile": {
-            "href": "http://m.espn.go.com/ncf/story?storyId=50691098"
-          },
-          "web": {
-            "href": "https://www.espn.com/college-football/story/_/id/50691098/dickert-wake-forest-undersold-1-player-all-acc-1st-team"
-          }
-        },
-        "premium": false
-      },
-      {
-        "id": 50690581,
-        "nowId": "1-50690581",
-        "contentKey": "50690581-1-5-1",
-        "dataSourceIdentifier": "56a3061f40edc",
-        "type": "HeadlineNews",
-        "headline": "Utah preserves perfect season with thrilling rally, keeps No. 1 CFP seed in play",
-        "description": "Utah erased a 19-point deficit to stun Texas Tech 34-33, preserving its undefeated season and keeping its hopes of earning the No. 1 seed in the CFP alive.",
-        "lastModified": "2026-12-05T09:24:12Z",
-        "published": "2026-12-05T09:24:12Z",
-        "images": [
-          {
-            "dataSourceIdentifier": "8beb4ec318657",
-            "id": 50690361,
-            "type": "header",
-            "name": "Wayshawn Parker [600x400]",
-            "credit": "Photo by George Walker/Icon Sportswire",
-            "height": 400,
-            "width": 600,
-            "url": "https://a.espncdn.com/photo/2026/1205/r1755803_600x400_3-2.jpg"
-          }
-        ],
-        "categories": [
-          {
-            "id": 9571,
-            "type": "league",
-            "uid": "s:20~l:23",
-            "guid": "0f8e3d42-fa27-3f60-9e8d-276e4892f50e",
-            "description": "NCAA Football",
-            "sportId": 23,
-            "leagueId": 23,
-            "league": {
-              "id": 23,
-              "description": "NCAA Football",
-              "abbreviation": "NCAAF",
-              "links": {
-                "mobile": {
-                  "leagues": {
-                    "href": "https://www.espn.com/college-football/"
-                  }
-                },
-                "web": {
-                  "leagues": {
-                    "href": "https://www.espn.com/college-football/"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 1158,
-            "type": "team",
-            "uid": "s:20~l:23~t:254",
-            "guid": "8dbdf443-6ffa-7a66-b58f-c0a7484ead29",
-            "description": "Utah Utes",
-            "sportId": 23,
-            "teamId": 254,
-            "team": {
-              "id": 254,
-              "description": "Utah Utes",
-              "abbreviation": "UTAH",
-              "shortDisplayName": "Utah",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/college-football/team/_/id/254/utah-utes"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/college-football/team/_/id/254/utah-utes"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 254,
-            "type": "team",
-            "guid": "9a038720-0f73-391f-91a4-00a582539a08",
-            "description": "University of Utah",
-            "sportId": 3170,
-            "teamId": 254,
-            "team": {
-              "id": 254,
-              "description": "University of Utah",
-              "abbreviation": "Utah",
-              "shortDisplayName": "Utah"
-            }
-          },
-          {
-            "id": 409224,
-            "type": "topic",
-            "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-            "description": "news",
-            "sportId": 0,
-            "topicId": 781
-          },
-          {
-            "id": 701550,
-            "type": "contributor",
-            "guid": "d0726391-5f94-3627-9952-a3cdbd9093dd",
-            "description": "Max Olson",
-            "slug": "max-olson",
-            "contributor": {
-              "id": 2037,
-              "description": "Max Olson"
-            }
-          }
-        ],
-        "byline": "Max Olson",
-        "links": {
-          "api": {
-            "self": {
-              "href": "https://content.core.api.espn.com/v1/sports/news/50690581"
-            }
-          },
-          "app": {
-            "sportscenter": {
-              "href": "sportscenter://x-callback-url/showStory?uid=50690581"
-            }
-          },
-          "mobile": {
-            "href": "http://m.espn.go.com/ncf/story?storyId=50690581"
-          },
-          "web": {
-            "href": "https://www.espn.com/college-football/story/_/id/50690581/utah-preserves-perfect-season-wins-big-12-title-texas-tech"
-          }
-        },
-        "premium": false
-      },
-      {
-        "id": 50690422,
-        "nowId": "1-50690422",
-        "contentKey": "50690422-1-5-1",
-        "dataSourceIdentifier": "14cddaa3ec4ce",
-        "type": "HeadlineNews",
-        "headline": "Texas Tech takes Utah 'down to the wire,' confident top-8 CFP seed awaits",
-        "description": "Texas Tech coach Joey McGuire believes the Red Raiders should have a shot at a CFP home game after a heartbreaking 34-33 loss to Utah on Friday night.",
-        "lastModified": "2026-12-05T12:41:30Z",
-        "published": "2026-12-05T12:41:30Z",
-        "images": [
-          {
-            "dataSourceIdentifier": "a99336146252e",
-            "id": 50690226,
-            "type": "header",
-            "name": "Ben Roberts [600x400]",
-            "credit": "Photo by Stacy Revere/Getty Images",
-            "height": 400,
-            "width": 600,
-            "url": "https://a.espncdn.com/photo/2026/1205/r1755797_600x400_3-2.jpg"
-          }
-        ],
-        "categories": [
-          {
-            "id": 9571,
-            "type": "league",
-            "uid": "s:20~l:23",
-            "guid": "0f8e3d42-fa27-3f60-9e8d-276e4892f50e",
-            "description": "NCAA Football",
-            "sportId": 23,
-            "leagueId": 23,
-            "league": {
-              "id": 23,
-              "description": "NCAA Football",
-              "abbreviation": "NCAAF",
-              "links": {
-                "mobile": {
-                  "leagues": {
-                    "href": "https://www.espn.com/college-football/"
-                  }
-                },
-                "web": {
-                  "leagues": {
-                    "href": "https://www.espn.com/college-football/"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 1078,
-            "type": "team",
-            "uid": "s:20~l:23~t:2641",
-            "guid": "4350bc91-1a0d-8292-bf66-9687147703f0",
-            "description": "Texas Tech Red Raiders",
-            "sportId": 23,
-            "teamId": 2641,
-            "team": {
-              "id": 2641,
-              "description": "Texas Tech Red Raiders",
-              "abbreviation": "TTU",
-              "shortDisplayName": "Texas Tech",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/college-football/team/_/id/2641/texas-tech-red-raiders"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/college-football/team/_/id/2641/texas-tech-red-raiders"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 2641,
-            "type": "team",
-            "guid": "b4c590f6-e36e-3d79-a357-d73bced5f9a6",
-            "description": "Texas Tech University",
-            "sportId": 3170,
-            "teamId": 2641,
-            "team": {
-              "id": 2641,
-              "description": "Texas Tech University",
-              "abbreviation": "Texas Tech",
-              "shortDisplayName": "Texas Tech"
-            }
-          },
-          {
-            "id": 409224,
-            "type": "topic",
-            "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
-            "description": "news",
-            "sportId": 0,
-            "topicId": 781
-          },
-          {
-            "id": 696434,
-            "type": "contributor",
-            "guid": "ed8d127c-7939-3d73-9dd5-3f0aea2d87f4",
-            "description": "Dave Wilson",
-            "slug": "dave-wilson",
-            "contributor": {
-              "id": 1998,
-              "description": "Dave Wilson"
-            }
-          }
-        ],
-        "byline": "Dave Wilson",
-        "links": {
-          "api": {
-            "self": {
-              "href": "https://content.core.api.espn.com/v1/sports/news/50690422"
-            }
-          },
-          "app": {
-            "sportscenter": {
-              "href": "sportscenter://x-callback-url/showStory?uid=50690422"
-            }
-          },
-          "mobile": {
-            "href": "http://m.espn.go.com/ncf/story?storyId=50690422"
-          },
-          "web": {
-            "href": "https://www.espn.com/college-football/story/_/id/50690422/texas-tech-confident-top-8-cfp-seed-awaits-loss-utah"
-          }
-        },
-        "premium": false
-      },
-      {
-        "id": 50690281,
-        "nowId": "1-50690281",
-        "contentKey": "50690281-1-21-1",
-        "dataSourceIdentifier": "b1f7ba6087ee2",
+        "id": 50701121,
+        "nowId": "1-50701121",
+        "contentKey": "50701121-1-21-1",
+        "dataSourceIdentifier": "32ac649dd300a",
         "type": "Recap",
-        "headline": "New Mexico wins Mountain West Conference championship 30-27 after NDSU misses late field goal",
-        "description": "\u2014 Luke Moga threw for 232 yards and a touchdown, Nick Romero made a go-ahead field goal with 2:55 remaining and New Mexico beat North Dakota State 30-27 on Friday night for its first...",
-        "lastModified": "2026-12-05T06:53:32Z",
-        "published": "2026-12-05T06:53:32Z",
+        "headline": "No. 1 Georgia beats No. 5 Texas 34-17 to close out SEC title game era with 3rd straight championship",
+        "description": "\u2014 Top-ranked Georgia harassed and then held off Arch Manning and Texas en route to a 34-17 victory Saturday to seize a slice of college football history by winning the 35th and final Southeastern Conference title game.",
+        "lastModified": "2026-12-06T11:17:52Z",
+        "published": "2026-12-06T11:17:52Z",
         "images": [
           {
             "type": "stitcher",
             "name": "espn.applewatch.awayhome.1",
-            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401874049.png?templateId=espn.applewatch.awayhome.1"
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401869545.png?templateId=espn.applewatch.awayhome.1"
           },
           {
             "type": "stitcher",
             "name": "espn.applewatch.homeaway.1",
-            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401874049.png?templateId=espn.applewatch.homeaway.1"
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401869545.png?templateId=espn.applewatch.homeaway.1"
           },
           {
             "type": "stitcher",
@@ -22834,7 +22903,7 @@
             "ratio": "16x9",
             "height": 173,
             "width": 308,
-            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401874049.png?templateId=espn.all.awayhome.16x9.1"
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401869545.png?templateId=espn.all.awayhome.16x9.1"
           },
           {
             "type": "stitcher",
@@ -22842,7 +22911,7 @@
             "ratio": "16x9",
             "height": 173,
             "width": 308,
-            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401874049.png?templateId=espn.all.homeaway.16x9.1"
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401869545.png?templateId=espn.all.homeaway.16x9.1"
           },
           {
             "type": "stitcher",
@@ -22850,7 +22919,7 @@
             "ratio": "1x1",
             "height": 308,
             "width": 308,
-            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401874049.png?templateId=espn.all.awayhome.1x1.1"
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401869545.png?templateId=espn.all.awayhome.1x1.1"
           },
           {
             "type": "stitcher",
@@ -22858,7 +22927,7 @@
             "ratio": "1x1",
             "height": 308,
             "width": 308,
-            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401874049.png?templateId=espn.all.homeaway.1x1.1"
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401869545.png?templateId=espn.all.homeaway.1x1.1"
           },
           {
             "type": "stitcher",
@@ -22866,7 +22935,7 @@
             "ratio": "5x2",
             "height": 124,
             "width": 308,
-            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401874049.png?templateId=espn.all.awayhome.5x2.1"
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401869545.png?templateId=espn.all.awayhome.5x2.1"
           },
           {
             "type": "stitcher",
@@ -22874,7 +22943,7 @@
             "ratio": "5x2",
             "height": 124,
             "width": 308,
-            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401874049.png?templateId=espn.all.homeaway.5x2.1"
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401869545.png?templateId=espn.all.homeaway.5x2.1"
           },
           {
             "type": "stitcher",
@@ -22882,7 +22951,7 @@
             "ratio": "16x9",
             "height": 353,
             "width": 628,
-            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401874049.png?templateId=espn.all.awayhome.16x9.2"
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401869545.png?templateId=espn.all.awayhome.16x9.2"
           },
           {
             "type": "stitcher",
@@ -22890,7 +22959,7 @@
             "ratio": "16x9",
             "height": 353,
             "width": 628,
-            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401874049.png?templateId=espn.all.homeaway.16x9.2"
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401869545.png?templateId=espn.all.homeaway.16x9.2"
           },
           {
             "type": "stitcher",
@@ -22898,7 +22967,7 @@
             "ratio": "5x2",
             "height": 251,
             "width": 628,
-            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401874049.png?templateId=espn.all.awayhome.5x2.2"
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401869545.png?templateId=espn.all.awayhome.5x2.2"
           },
           {
             "type": "stitcher",
@@ -22906,7 +22975,15 @@
             "ratio": "5x2",
             "height": 251,
             "width": 628,
-            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401874049.png?templateId=espn.all.homeaway.5x2.2"
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401869545.png?templateId=espn.all.homeaway.5x2.2"
+          },
+          {
+            "type": "Media",
+            "name": "Smart says it would be a 'travesty' if Stockton is not Heisman finalist",
+            "caption": "Kirby Smart makes the case for Gunner Stockton to be a finalist to win the Heisman Trophy by highlighting his elite leadership of the SEC Champion Bulldogs.",
+            "height": 324,
+            "width": 576,
+            "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_SEC_NCF_Interview_Kirby_desk_261205/dm_261205_SEC_NCF_Interview_Kirby_desk_261205.jpg"
           }
         ],
         "categories": [
@@ -22936,155 +23013,6 @@
               }
             }
           },
-          {
-            "id": 1156,
-            "type": "team",
-            "uid": "s:20~l:23~t:167",
-            "guid": "a35083ab-ed9e-a3f2-be14-f7958c2b6655",
-            "description": "New Mexico Lobos",
-            "sportId": 23,
-            "teamId": 167,
-            "team": {
-              "id": 167,
-              "description": "New Mexico Lobos",
-              "abbreviation": "UNM",
-              "shortDisplayName": "New Mexico",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/college-football/team/_/id/167/new-mexico-lobos"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/college-football/team/_/id/167/new-mexico-lobos"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 167,
-            "type": "team",
-            "guid": "e459d089-5349-3586-94b8-794ba4b038e2",
-            "description": "University of New Mexico",
-            "sportId": 3170,
-            "teamId": 167,
-            "team": {
-              "id": 167,
-              "description": "University of New Mexico",
-              "abbreviation": "New Mexico",
-              "shortDisplayName": "New Mexico"
-            }
-          },
-          {
-            "id": 14855,
-            "type": "team",
-            "uid": "s:20~l:23~t:2449",
-            "guid": "1ea4925c-7fb3-b48b-60c4-ed969feb6a1c",
-            "description": "North Dakota State Bison",
-            "sportId": 23,
-            "teamId": 2449,
-            "team": {
-              "id": 2449,
-              "description": "North Dakota State Bison",
-              "abbreviation": "NDSU",
-              "shortDisplayName": "N Dakota St",
-              "links": {
-                "mobile": {
-                  "teams": {
-                    "href": "https://www.espn.com/college-football/team/_/id/2449/north-dakota-state-bison"
-                  }
-                },
-                "web": {
-                  "teams": {
-                    "href": "https://www.espn.com/college-football/team/_/id/2449/north-dakota-state-bison"
-                  }
-                }
-              }
-            }
-          },
-          {
-            "id": 2449,
-            "type": "team",
-            "guid": "6c366161-b99b-38ee-ac3c-1d2a658e54b2",
-            "description": "North Dakota State University",
-            "sportId": 3170,
-            "teamId": 2449,
-            "team": {
-              "id": 2449,
-              "description": "North Dakota State University",
-              "abbreviation": "North Dakota State",
-              "shortDisplayName": "North Dakota State"
-            }
-          },
-          {
-            "type": "event",
-            "uid": "s:20~l:23~e:401874049",
-            "guid": "0ad9c38f-db3b-30a8-b866-6c31bf417fc6",
-            "description": "North Dakota State Bison @ New Mexico Lobos",
-            "eventId": 401874049,
-            "event": {
-              "id": 401874049,
-              "sport": "football",
-              "league": "college-football",
-              "description": "North Dakota State Bison @ New Mexico Lobos",
-              "links": {
-                "mobile": {
-                  "event": {
-                    "href": "https://www.espn.com/college-football/game/_/gameId/401874049"
-                  }
-                },
-                "web": {
-                  "event": {
-                    "href": "https://www.espn.com/college-football/game/_/gameId/401874049"
-                  }
-                }
-              }
-            }
-          }
-        ],
-        "links": {
-          "api": {
-            "self": {
-              "href": "https://content.core.api.espn.com/v1/sports/news/50690281"
-            }
-          },
-          "app": {
-            "sportscenter": {
-              "href": "sportscenter://x-callback-url/showStory?uid=50690281"
-            }
-          },
-          "mobile": {
-            "href": "http://m.espn.go.com/ncf/story?storyId=50690281"
-          },
-          "web": {
-            "href": "http://www.espn.com/ncf/recap?gameId=401874049"
-          }
-        },
-        "premium": false
-      },
-      {
-        "id": 50690179,
-        "nowId": "1-50690179",
-        "contentKey": "50690179-1-293-1",
-        "dataSourceIdentifier": "17517a95c814f",
-        "type": "Media",
-        "headline": "Gunner Stockton's path to the starting role at Georgia",
-        "description": "SEC Network's Ryan McGee tells Stockton's story of becoming the starting QB for the Bulldogs and the test of patience that led him to his golden opportunity.",
-        "lastModified": "2026-12-05T06:19:47Z",
-        "published": "2026-12-05T06:19:47Z",
-        "images": [
-          {
-            "name": "Gunner Stockton's path to the starting role at Georgia",
-            "caption": "SEC Network's Ryan McGee tells Stockton's story of becoming the starting QB for the Bulldogs and the test of patience that led him to his golden opportunity.",
-            "alt": "",
-            "height": 324,
-            "width": 576,
-            "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_SEC_NCF_Feature_Stockton_georgia_feature_261204/dm_261205_SEC_NCF_Feature_Stockton_georgia_feature_261204.jpg"
-          }
-        ],
-        "categories": [
           {
             "id": 1091,
             "type": "team",
@@ -23127,25 +23055,302 @@
             }
           },
           {
-            "id": 537005,
-            "type": "athlete",
-            "uid": "s:20~l:23~a:4685578",
-            "guid": "92216e10-ecb5-3f47-b3c6-7509972e91de",
-            "description": "Gunner Stockton",
+            "id": 1077,
+            "type": "team",
+            "uid": "s:20~l:23~t:251",
+            "guid": "013a8bab-0dd5-f6a0-45e6-1128a124f34b",
+            "description": "Texas Longhorns",
             "sportId": 23,
-            "athleteId": 4685578,
+            "teamId": 251,
+            "team": {
+              "id": 251,
+              "description": "Texas Longhorns",
+              "abbreviation": "TEX",
+              "shortDisplayName": "Texas",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/college-football/team/_/id/251/texas-longhorns"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/college-football/team/_/id/251/texas-longhorns"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 251,
+            "type": "team",
+            "guid": "a5881f63-e491-3e48-9064-916de4a4849a",
+            "description": "University of Texas",
+            "sportId": 3170,
+            "teamId": 251,
+            "team": {
+              "id": 251,
+              "description": "University of Texas",
+              "abbreviation": "Texas",
+              "shortDisplayName": "Texas"
+            }
+          },
+          {
+            "type": "event",
+            "uid": "s:20~l:23~e:401869545",
+            "guid": "e54a8cc7-d239-38e5-90ab-594388dede50",
+            "description": "Texas Longhorns @ Georgia Bulldogs",
+            "eventId": 401869545,
+            "event": {
+              "id": 401869545,
+              "sport": "football",
+              "league": "college-football",
+              "description": "Texas Longhorns @ Georgia Bulldogs",
+              "links": {
+                "mobile": {
+                  "event": {
+                    "href": "https://www.espn.com/college-football/game/_/gameId/401869545"
+                  }
+                },
+                "web": {
+                  "event": {
+                    "href": "https://www.espn.com/college-football/game/_/gameId/401869545"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "links": {
+          "api": {
+            "self": {
+              "href": "https://content.core.api.espn.com/v1/sports/news/50701121"
+            }
+          },
+          "app": {
+            "sportscenter": {
+              "href": "sportscenter://x-callback-url/showStory?uid=50701121"
+            }
+          },
+          "mobile": {
+            "href": "http://m.espn.go.com/ncf/story?storyId=50701121"
+          },
+          "web": {
+            "href": "http://www.espn.com/ncf/recap?gameId=401869545"
+          }
+        },
+        "premium": false
+      },
+      {
+        "id": 50700632,
+        "nowId": "1-50700632",
+        "contentKey": "50700632-1-293-1",
+        "dataSourceIdentifier": "7dc1f6905270b",
+        "type": "Media",
+        "headline": "Bob Chesney proud of 'the foundation that's been laid' at UCLA",
+        "description": "Bob Chesney proud of 'the foundation that's been laid' at UCLA",
+        "lastModified": "2026-12-06T07:10:06Z",
+        "published": "2026-12-06T07:10:06Z",
+        "images": [
+          {
+            "name": "Bob Chesney proud of 'the foundation that's been laid' at UCLA",
+            "caption": "Bob Chesney proud of 'the foundation that's been laid' at UCLA",
+            "alt": "",
+            "height": 324,
+            "width": 576,
+            "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_chesney_presser/dm_261206_chesney_presser.jpg"
+          }
+        ],
+        "categories": [
+          {
+            "id": 664675,
+            "type": "editorialindicator",
+            "guid": "e8acf0b3-14b1-3a2f-813e-54390eff67c3",
+            "description": "League Boost"
+          },
+          {
+            "id": 9571,
+            "type": "league",
+            "uid": "s:20~l:23",
+            "guid": "0f8e3d42-fa27-3f60-9e8d-276e4892f50e",
+            "description": "NCAA Football",
+            "sportId": 23,
+            "leagueId": 23,
+            "league": {
+              "id": 23,
+              "description": "NCAA Football",
+              "abbreviation": "NCAAF",
+              "links": {
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/college-football/"
+                  }
+                },
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/college-football/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 1106,
+            "type": "team",
+            "uid": "s:20~l:23~t:26",
+            "guid": "426a47d7-bf9e-2d90-af84-6533b43957e0",
+            "description": "UCLA Bruins",
+            "sportId": 23,
+            "teamId": 26,
+            "team": {
+              "id": 26,
+              "description": "UCLA Bruins",
+              "abbreviation": "UCLA",
+              "shortDisplayName": "UCLA",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/college-football/team/_/id/26/ucla-bruins"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/college-football/team/_/id/26/ucla-bruins"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 26,
+            "type": "team",
+            "guid": "5da8e04c-d85c-376d-b336-9342e0bfdd7c",
+            "description": "University of California at Los Angeles",
+            "sportId": 3170,
+            "teamId": 26,
+            "team": {
+              "id": 26,
+              "description": "University of California at Los Angeles",
+              "abbreviation": "UCLA",
+              "shortDisplayName": "UCLA"
+            }
+          },
+          {
+            "type": "event",
+            "uid": "s:20~l:23~e:401869534",
+            "guid": "e9b4c2d1-c9f5-3357-8711-93a7573cb027",
+            "description": "UCLA Bruins @ Indiana Hoosiers",
+            "eventId": 401869534,
+            "event": {
+              "id": 401869534,
+              "sport": "football",
+              "league": "college-football",
+              "description": "UCLA Bruins @ Indiana Hoosiers",
+              "links": {
+                "mobile": {
+                  "event": {
+                    "href": "https://www.espn.com/college-football/game/_/gameId/401869534"
+                  }
+                },
+                "web": {
+                  "event": {
+                    "href": "https://www.espn.com/college-football/game/_/gameId/401869534"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "links": {
+          "api": {
+            "artwork": {
+              "href": "https://artwork.api.espn.com/artwork/collections/media/72cbdb15-0fb7-4ada-999f-ab3bf10a3d2a"
+            },
+            "self": {
+              "href": "https://content.core.api.espn.com/v1/video/clips/50700632"
+            }
+          },
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showVideo?videoID=50700632&videoDSI=7dc1f6905270b"
+          },
+          "web": {
+            "href": "https://www.espn.com/video/clip/_/id/50700632/bob-chesney-proud-foundation-laid-ucla",
+            "self": {
+              "href": "https://www.espn.com/video/clip/_/id/50700632/bob-chesney-proud-foundation-laid-ucla",
+              "dsi": {
+                "href": "https://www.espn.com/video/clip?id=7dc1f6905270b"
+              }
+            }
+          }
+        },
+        "premium": false
+      },
+      {
+        "id": 50700503,
+        "nowId": "1-50700503",
+        "contentKey": "50700503-1-293-1",
+        "dataSourceIdentifier": "b9cbb56a9faad",
+        "type": "Media",
+        "headline": "Northern Arizona Lumberjacks vs. South Dakota Coyotes: Full Highlights",
+        "description": "Northern Arizona Lumberjacks vs. South Dakota Coyotes: Full Highlights",
+        "lastModified": "2026-12-06T06:36:09Z",
+        "published": "2026-12-06T06:36:09Z",
+        "images": [
+          {
+            "name": "Northern Arizona Lumberjacks vs. South Dakota Coyotes: Full Highlights",
+            "caption": "Northern Arizona Lumberjacks vs. South Dakota Coyotes: Full Highlights",
+            "alt": "",
+            "height": 324,
+            "width": 576,
+            "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/ed4aae9f-6534-4021-8f71-e25329d1b498/ed4aae9f-6534-4021-8f71-e25329d1b498.jpg"
+          }
+        ],
+        "categories": [
+          {
+            "id": 495094,
+            "type": "athlete",
+            "uid": "s:20~l:23~a:4878223",
+            "guid": "cdaa7502-ef00-303e-a011-261777745758",
+            "description": "Jackson Proctor",
+            "sportId": 23,
+            "athleteId": 4878223,
             "athlete": {
-              "id": 4685578,
-              "description": "Gunner Stockton",
+              "id": 4878223,
+              "description": "Jackson Proctor",
               "links": {
                 "mobile": {
                   "athletes": {
-                    "href": "https://www.espn.com/college-football/player/_/id/4685578/gunner-stockton"
+                    "href": "https://www.espn.com/college-football/player/_/id/4878223/jackson-proctor"
                   }
                 },
                 "web": {
                   "athletes": {
-                    "href": "https://www.espn.com/college-football/player/_/id/4685578/gunner-stockton"
+                    "href": "https://www.espn.com/college-football/player/_/id/4878223/jackson-proctor"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 728138,
+            "type": "athlete",
+            "uid": "s:20~l:23~a:5300698",
+            "guid": "0ac35f54-55cc-35e0-934d-d70f41354de0",
+            "description": "Quran Gossett",
+            "sportId": 23,
+            "athleteId": 5300698,
+            "athlete": {
+              "id": 5300698,
+              "description": "Quran Gossett",
+              "links": {
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/college-football/player/_/id/5300698/quran-gossett"
+                  }
+                },
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/college-football/player/_/id/5300698/quran-gossett"
                   }
                 }
               }
@@ -23178,32 +23383,117 @@
             }
           },
           {
-            "id": 126329,
-            "type": "topic",
-            "guid": "78632891-79dd-a9ab-c720-008c86f843de",
-            "description": "sec network",
-            "sportId": 0,
-            "topicId": 89
+            "id": 843336,
+            "type": "athlete",
+            "uid": "s:20~l:23~a:5441938",
+            "guid": "3717e897-b050-3827-85f2-10f5020ef40c",
+            "description": "Courtney Rivers",
+            "sportId": 23,
+            "athleteId": 5441938,
+            "athlete": {
+              "id": 5441938,
+              "description": "Courtney Rivers",
+              "links": {
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/college-football/player/_/id/5441938/courtney-rivers"
+                  }
+                },
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/college-football/player/_/id/5441938/courtney-rivers"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 711821,
+            "type": "editorialindicator",
+            "guid": "f3e05446-8d07-3064-a239-c10c32884ea2",
+            "description": "SC4U - Full Highlight"
+          },
+          {
+            "id": 711824,
+            "type": "editorialindicator",
+            "guid": "d348c764-47d9-3e31-bd75-d39dfde52c26",
+            "description": "SC4U  - Eligible"
+          },
+          {
+            "id": 711828,
+            "type": "editorialindicator",
+            "guid": "b14f9e1f-2d2c-3b10-b39d-d781f4c4aba7",
+            "description": "4 Star Rating"
+          },
+          {
+            "id": 729412,
+            "type": "athlete",
+            "uid": "s:20~l:23~a:5302115",
+            "guid": "88a439cc-7336-3382-b896-ca9a4978ffc3",
+            "description": "Austyn Modrzewski",
+            "sportId": 23,
+            "athleteId": 5302115,
+            "athlete": {
+              "id": 5302115,
+              "description": "Austyn Modrzewski",
+              "links": {
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/college-football/player/_/id/5302115/austyn-modrzewski"
+                  }
+                },
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/college-football/player/_/id/5302115/austyn-modrzewski"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "event",
+            "uid": "s:20~l:23~e:401934103",
+            "guid": "db55bb9c-aa45-3e0e-81a9-d769bfa559c5",
+            "description": "Northern Arizona Lumberjacks @ South Dakota Coyotes",
+            "eventId": 401934103,
+            "event": {
+              "id": 401934103,
+              "sport": "football",
+              "league": "college-football",
+              "description": "Northern Arizona Lumberjacks @ South Dakota Coyotes",
+              "links": {
+                "mobile": {
+                  "event": {
+                    "href": "https://www.espn.com/college-football/game/_/gameId/401934103"
+                  }
+                },
+                "web": {
+                  "event": {
+                    "href": "https://www.espn.com/college-football/game/_/gameId/401934103"
+                  }
+                }
+              }
+            }
           }
         ],
         "links": {
           "api": {
             "artwork": {
-              "href": "https://artwork.api.espn.com/artwork/collections/media/2d494c04-0b97-4780-aa88-137e38a7c42c"
+              "href": "https://artwork.api.espn.com/artwork/collections/media/d77ecdfe-fc35-4f53-a013-e0c576b91222"
             },
             "self": {
-              "href": "https://content.core.api.espn.com/v1/video/clips/50690179"
+              "href": "https://content.core.api.espn.com/v1/video/clips/50700503"
             }
           },
           "sportscenter": {
-            "href": "sportscenter://x-callback-url/showVideo?videoID=50690179&videoDSI=17517a95c814f"
+            "href": "sportscenter://x-callback-url/showVideo?videoID=50700503&videoDSI=b9cbb56a9faad"
           },
           "web": {
-            "href": "https://www.espn.com/video/clip/_/id/50690179/gunner-stockton-path-starting-role-georgia",
+            "href": "https://www.espn.com/video/clip/_/id/50700503/full-highlights",
             "self": {
-              "href": "https://www.espn.com/video/clip/_/id/50690179/gunner-stockton-path-starting-role-georgia",
+              "href": "https://www.espn.com/video/clip/_/id/50700503/full-highlights",
               "dsi": {
-                "href": "https://www.espn.com/video/clip?id=17517a95c814f"
+                "href": "https://www.espn.com/video/clip?id=b9cbb56a9faad"
               }
             }
           }
@@ -23211,23 +23501,33 @@
         "premium": false
       },
       {
-        "id": 50690119,
-        "nowId": "1-50690119",
-        "contentKey": "50690119-1-293-1",
-        "dataSourceIdentifier": "9127119cfa3b0",
-        "type": "Media",
-        "headline": "Richt, Cobb reflect on careers after being named SEC Legends",
-        "description": "Former Kentucky star and SEC Legend Randall Cobb reflects on what made playing in the SEC so special as Mark Richt reminisces on coaching Benjamin Watson at Georgia.",
-        "lastModified": "2026-12-05T06:09:00Z",
-        "published": "2026-12-05T06:09:00Z",
+        "id": 50700502,
+        "nowId": "1-50700502",
+        "contentKey": "50700502-1-5-1",
+        "dataSourceIdentifier": "71503122b3fcf",
+        "type": "HeadlineNews",
+        "headline": "Bob Chesney bullish on UCLA's future after Big Ten title game loss to Indiana",
+        "description": "After falling to Indiana and seeing its CFP hopes dashed, UCLA remains confident it has a blueprint for winning after Bob Chesney's first season.",
+        "lastModified": "2026-12-06T08:19:30Z",
+        "published": "2026-12-06T08:19:30Z",
         "images": [
           {
-            "name": "Richt, Cobb reflect on careers after being named SEC Legends",
-            "caption": "Former Kentucky star and SEC Legend Randall Cobb reflects on what made playing in the SEC so special as Mark Richt reminisces on coaching Benjamin Watson at Georgia.",
-            "alt": "",
+            "dataSourceIdentifier": "6ec52103973d1",
+            "id": 50700489,
+            "type": "header",
+            "name": "UCLA Bruins [600x400]",
+            "credit": "Photo by Justin Casterline/Getty Images",
+            "height": 400,
+            "width": 600,
+            "url": "https://a.espncdn.com/photo/2026/1206/r1756211_600x400_3-2.jpg"
+          },
+          {
+            "type": "Media",
+            "name": "Bob Chesney proud of 'the foundation that's been laid' at UCLA",
+            "caption": "Bob Chesney proud of 'the foundation that's been laid' at UCLA",
             "height": 324,
             "width": 576,
-            "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1205/dm_261205_SEC_NCF_Interview_Legends_interview_261204/dm_261205_SEC_NCF_Interview_Legends_interview_261204.jpg"
+            "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/dm_261206_chesney_presser/dm_261206_chesney_presser.jpg"
           }
         ],
         "categories": [
@@ -23258,32 +23558,490 @@
             }
           },
           {
-            "id": 126329,
+            "id": 1106,
+            "type": "team",
+            "uid": "s:20~l:23~t:26",
+            "guid": "426a47d7-bf9e-2d90-af84-6533b43957e0",
+            "description": "UCLA Bruins",
+            "sportId": 23,
+            "teamId": 26,
+            "team": {
+              "id": 26,
+              "description": "UCLA Bruins",
+              "abbreviation": "UCLA",
+              "shortDisplayName": "UCLA",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/college-football/team/_/id/26/ucla-bruins"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/college-football/team/_/id/26/ucla-bruins"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 26,
+            "type": "team",
+            "guid": "5da8e04c-d85c-376d-b336-9342e0bfdd7c",
+            "description": "University of California at Los Angeles",
+            "sportId": 3170,
+            "teamId": 26,
+            "team": {
+              "id": 26,
+              "description": "University of California at Los Angeles",
+              "abbreviation": "UCLA",
+              "shortDisplayName": "UCLA"
+            }
+          },
+          {
+            "id": 409224,
             "type": "topic",
-            "guid": "78632891-79dd-a9ab-c720-008c86f843de",
-            "description": "sec network",
+            "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+            "description": "news",
             "sportId": 0,
-            "topicId": 89
+            "topicId": 781
+          },
+          {
+            "id": 696433,
+            "type": "contributor",
+            "guid": "09028459-5496-3d36-af7e-0a5823b9a420",
+            "description": "Jake Trotter",
+            "slug": "jake-trotter",
+            "contributor": {
+              "id": 2041,
+              "description": "Jake Trotter"
+            }
+          }
+        ],
+        "byline": "Jake Trotter",
+        "links": {
+          "api": {
+            "self": {
+              "href": "https://content.core.api.espn.com/v1/sports/news/50700502"
+            }
+          },
+          "app": {
+            "sportscenter": {
+              "href": "sportscenter://x-callback-url/showStory?uid=50700502"
+            }
+          },
+          "mobile": {
+            "href": "http://m.espn.go.com/ncf/story?storyId=50700502"
+          },
+          "web": {
+            "href": "https://www.espn.com/college-football/story/_/id/50700502/bob-chesney-bullish-ucla-future-loss-indiana"
+          }
+        },
+        "premium": false
+      },
+      {
+        "id": 50700490,
+        "nowId": "1-50700490",
+        "contentKey": "50700490-1-21-1",
+        "dataSourceIdentifier": "49b45ebf6c214",
+        "type": "Recap",
+        "headline": "South Dakota beats Northern Arizona 35-28 in FCS playoffs, advances to 4th straight quarterfinals",
+        "description": "\u2014 Austyn Modrzewski threw a 26-yard touchdown pass to Chris Herrin and added a 1-yard rushing TD to help No. 10 seed South Dakota beat seventh-seeded Northern Arizona beat South Dakota 35-28 on Saturday night in the second round of the Football...",
+        "lastModified": "2026-12-06T06:34:32Z",
+        "published": "2026-12-06T06:34:32Z",
+        "images": [
+          {
+            "type": "stitcher",
+            "name": "espn.applewatch.awayhome.1",
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401934103.png?templateId=espn.applewatch.awayhome.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.applewatch.homeaway.1",
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401934103.png?templateId=espn.applewatch.homeaway.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.awayhome.16x9.1",
+            "ratio": "16x9",
+            "height": 173,
+            "width": 308,
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401934103.png?templateId=espn.all.awayhome.16x9.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.homeaway.16x9.1",
+            "ratio": "16x9",
+            "height": 173,
+            "width": 308,
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401934103.png?templateId=espn.all.homeaway.16x9.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.awayhome.1x1.1",
+            "ratio": "1x1",
+            "height": 308,
+            "width": 308,
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401934103.png?templateId=espn.all.awayhome.1x1.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.homeaway.1x1.1",
+            "ratio": "1x1",
+            "height": 308,
+            "width": 308,
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401934103.png?templateId=espn.all.homeaway.1x1.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.awayhome.5x2.1",
+            "ratio": "5x2",
+            "height": 124,
+            "width": 308,
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401934103.png?templateId=espn.all.awayhome.5x2.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.homeaway.5x2.1",
+            "ratio": "5x2",
+            "height": 124,
+            "width": 308,
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401934103.png?templateId=espn.all.homeaway.5x2.1"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.awayhome.16x9.2",
+            "ratio": "16x9",
+            "height": 353,
+            "width": 628,
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401934103.png?templateId=espn.all.awayhome.16x9.2"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.homeaway.16x9.2",
+            "ratio": "16x9",
+            "height": 353,
+            "width": 628,
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401934103.png?templateId=espn.all.homeaway.16x9.2"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.awayhome.5x2.2",
+            "ratio": "5x2",
+            "height": 251,
+            "width": 628,
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401934103.png?templateId=espn.all.awayhome.5x2.2"
+          },
+          {
+            "type": "stitcher",
+            "name": "espn.all.homeaway.5x2.2",
+            "ratio": "5x2",
+            "height": 251,
+            "width": 628,
+            "url": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401934103.png?templateId=espn.all.homeaway.5x2.2"
+          },
+          {
+            "type": "Media",
+            "name": "Northern Arizona Lumberjacks vs. South Dakota Coyotes: Full Highlights",
+            "caption": "Northern Arizona Lumberjacks vs. South Dakota Coyotes: Full Highlights",
+            "height": 324,
+            "width": 576,
+            "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/ed4aae9f-6534-4021-8f71-e25329d1b498/ed4aae9f-6534-4021-8f71-e25329d1b498.jpg"
+          }
+        ],
+        "categories": [
+          {
+            "id": 9571,
+            "type": "league",
+            "uid": "s:20~l:23",
+            "guid": "0f8e3d42-fa27-3f60-9e8d-276e4892f50e",
+            "description": "NCAA Football",
+            "sportId": 23,
+            "leagueId": 23,
+            "league": {
+              "id": 23,
+              "description": "NCAA Football",
+              "abbreviation": "NCAAF",
+              "links": {
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/college-football/"
+                  }
+                },
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/college-football/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 51546,
+            "type": "team",
+            "uid": "s:20~l:23~t:233",
+            "guid": "685d1fc6-d6a0-edf9-8ced-aa8a01ec284d",
+            "description": "South Dakota Coyotes",
+            "sportId": 23,
+            "teamId": 233,
+            "team": {
+              "id": 233,
+              "description": "South Dakota Coyotes",
+              "abbreviation": "SDAK",
+              "shortDisplayName": "South Dakota",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/college-football/team/_/id/233/south-dakota-coyotes"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/college-football/team/_/id/233/south-dakota-coyotes"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 233,
+            "type": "team",
+            "guid": "3390e814-d313-3194-92e5-bde1dc35da28",
+            "description": "University of South Dakota",
+            "sportId": 3170,
+            "teamId": 233,
+            "team": {
+              "id": 233,
+              "description": "University of South Dakota",
+              "abbreviation": "South Dakota",
+              "shortDisplayName": "South Dakota"
+            }
+          },
+          {
+            "id": 1191,
+            "type": "team",
+            "uid": "s:20~l:23~t:2464",
+            "guid": "13a1a38b-3653-40e9-52d2-4cce35138820",
+            "description": "Northern Arizona Lumberjacks",
+            "sportId": 23,
+            "teamId": 2464,
+            "team": {
+              "id": 2464,
+              "description": "Northern Arizona Lumberjacks",
+              "abbreviation": "NAU",
+              "shortDisplayName": "N Arizona",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/college-football/team/_/id/2464/northern-arizona-lumberjacks"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/college-football/team/_/id/2464/northern-arizona-lumberjacks"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 2464,
+            "type": "team",
+            "guid": "780000fa-650c-3999-8c36-9fb161605e69",
+            "description": "Northern Arizona University",
+            "sportId": 3170,
+            "teamId": 2464,
+            "team": {
+              "id": 2464,
+              "description": "Northern Arizona University",
+              "abbreviation": "Northern Arizona",
+              "shortDisplayName": "Northern Arizona"
+            }
+          },
+          {
+            "type": "event",
+            "uid": "s:20~l:23~e:401934103",
+            "guid": "db55bb9c-aa45-3e0e-81a9-d769bfa559c5",
+            "description": "Northern Arizona Lumberjacks @ South Dakota Coyotes",
+            "eventId": 401934103,
+            "event": {
+              "id": 401934103,
+              "sport": "football",
+              "league": "college-football",
+              "description": "Northern Arizona Lumberjacks @ South Dakota Coyotes",
+              "links": {
+                "mobile": {
+                  "event": {
+                    "href": "https://www.espn.com/college-football/game/_/gameId/401934103"
+                  }
+                },
+                "web": {
+                  "event": {
+                    "href": "https://www.espn.com/college-football/game/_/gameId/401934103"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "links": {
+          "api": {
+            "self": {
+              "href": "https://content.core.api.espn.com/v1/sports/news/50700490"
+            }
+          },
+          "app": {
+            "sportscenter": {
+              "href": "sportscenter://x-callback-url/showStory?uid=50700490"
+            }
+          },
+          "mobile": {
+            "href": "http://m.espn.go.com/ncf/story?storyId=50700490"
+          },
+          "web": {
+            "href": "http://www.espn.com/ncf/recap?gameId=401934103"
+          }
+        },
+        "premium": false
+      },
+      {
+        "id": 50700200,
+        "nowId": "1-50700200",
+        "contentKey": "50700200-1-293-1",
+        "dataSourceIdentifier": "a98810741d29e",
+        "type": "Media",
+        "headline": "Cignetti after Big Ten title: Indiana's 'got the heart of a champion'",
+        "description": "Cignetti after Big Ten title: Indiana's 'got the heart of a champion'",
+        "lastModified": "2026-12-06T05:47:19Z",
+        "published": "2026-12-06T05:47:19Z",
+        "images": [
+          {
+            "name": "Cignetti after Big Ten title: Indiana's 'got the heart of a champion'",
+            "caption": "Cignetti after Big Ten title: Indiana's 'got the heart of a champion'",
+            "alt": "",
+            "height": 324,
+            "width": 576,
+            "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/ss_20261206_004302923_3778841/ss_20261206_004302923_3778841.jpg"
+          }
+        ],
+        "categories": [
+          {
+            "id": 9571,
+            "type": "league",
+            "uid": "s:20~l:23",
+            "guid": "0f8e3d42-fa27-3f60-9e8d-276e4892f50e",
+            "description": "NCAA Football",
+            "sportId": 23,
+            "leagueId": 23,
+            "league": {
+              "id": 23,
+              "description": "NCAA Football",
+              "abbreviation": "NCAAF",
+              "links": {
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/college-football/"
+                  }
+                },
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/college-football/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 1080,
+            "type": "team",
+            "uid": "s:20~l:23~t:84",
+            "guid": "bd06efe1-3050-2356-37c1-4b3fef1c29be",
+            "description": "Indiana Hoosiers",
+            "sportId": 23,
+            "teamId": 84,
+            "team": {
+              "id": 84,
+              "description": "Indiana Hoosiers",
+              "abbreviation": "IU",
+              "shortDisplayName": "Indiana",
+              "links": {
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/college-football/team/_/id/84/indiana-hoosiers"
+                  }
+                },
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/college-football/team/_/id/84/indiana-hoosiers"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 84,
+            "type": "team",
+            "guid": "792ba7c6-9f41-3563-a1a4-fdef86947037",
+            "description": "Indiana University",
+            "sportId": 3170,
+            "teamId": 84,
+            "team": {
+              "id": 84,
+              "description": "Indiana University",
+              "abbreviation": "Indiana",
+              "shortDisplayName": "Indiana"
+            }
+          },
+          {
+            "id": 664675,
+            "type": "editorialindicator",
+            "guid": "e8acf0b3-14b1-3a2f-813e-54390eff67c3",
+            "description": "League Boost"
+          },
+          {
+            "type": "event",
+            "uid": "s:20~l:23~e:401869534",
+            "guid": "e9b4c2d1-c9f5-3357-8711-93a7573cb027",
+            "description": "UCLA Bruins @ Indiana Hoosiers",
+            "eventId": 401869534,
+            "event": {
+              "id": 401869534,
+              "sport": "football",
+              "league": "college-football",
+              "description": "UCLA Bruins @ Indiana Hoosiers",
+              "links": {
+                "mobile": {
+                  "event": {
+                    "href": "https://www.espn.com/college-football/game/_/gameId/401869534"
+                  }
+                },
+                "web": {
+                  "event": {
+                    "href": "https://www.espn.com/college-football/game/_/gameId/401869534"
+                  }
+                }
+              }
+            }
           }
         ],
         "links": {
           "api": {
             "artwork": {
-              "href": "https://artwork.api.espn.com/artwork/collections/media/da81e88e-bd91-48e5-8406-f282cc74d86c"
+              "href": "https://artwork.api.espn.com/artwork/collections/media/094c034c-9d84-4fc4-b4b8-e913e59ba424"
             },
             "self": {
-              "href": "https://content.core.api.espn.com/v1/video/clips/50690119"
+              "href": "https://content.core.api.espn.com/v1/video/clips/50700200"
             }
           },
           "sportscenter": {
-            "href": "sportscenter://x-callback-url/showVideo?videoID=50690119&videoDSI=9127119cfa3b0"
+            "href": "sportscenter://x-callback-url/showVideo?videoID=50700200&videoDSI=a98810741d29e"
           },
           "web": {
-            "href": "https://www.espn.com/video/clip/_/id/50690119/richt-cobb-reflect-careers-being-named-sec-legends",
+            "href": "https://www.espn.com/video/clip/_/id/50700200/indiana-got-heart-champion",
             "self": {
-              "href": "https://www.espn.com/video/clip/_/id/50690119/richt-cobb-reflect-careers-being-named-sec-legends",
+              "href": "https://www.espn.com/video/clip/_/id/50700200/indiana-got-heart-champion",
               "dsi": {
-                "href": "https://www.espn.com/video/clip?id=9127119cfa3b0"
+                "href": "https://www.espn.com/video/clip?id=a98810741d29e"
               }
             }
           }
@@ -23292,6 +24050,943 @@
       }
     ]
   },
+  "winprobability": [
+    {
+      "homeWinPercentage": 0.2914,
+      "tiePercentage": 0.0,
+      "playId": "4018628362"
+    },
+    {
+      "homeWinPercentage": 0.2992,
+      "tiePercentage": 0.0,
+      "playId": "4018628363"
+    },
+    {
+      "homeWinPercentage": 0.2884,
+      "tiePercentage": 0.0,
+      "playId": "40186283614"
+    },
+    {
+      "homeWinPercentage": 0.2912,
+      "tiePercentage": 0.0,
+      "playId": "40186283618"
+    },
+    {
+      "homeWinPercentage": 0.2788,
+      "tiePercentage": 0.0,
+      "playId": "40186283622"
+    },
+    {
+      "homeWinPercentage": 0.3172,
+      "tiePercentage": 0.0,
+      "playId": "40186283625"
+    },
+    {
+      "homeWinPercentage": 0.311,
+      "tiePercentage": 0.0,
+      "playId": "40186283631"
+    },
+    {
+      "homeWinPercentage": 0.3144,
+      "tiePercentage": 0.0,
+      "playId": "40186283635"
+    },
+    {
+      "homeWinPercentage": 0.3336,
+      "tiePercentage": 0.0,
+      "playId": "40186283640"
+    },
+    {
+      "homeWinPercentage": 0.3387,
+      "tiePercentage": 0.0,
+      "playId": "40186283645"
+    },
+    {
+      "homeWinPercentage": 0.3502,
+      "tiePercentage": 0.0,
+      "playId": "40186283649"
+    },
+    {
+      "homeWinPercentage": 0.3622,
+      "tiePercentage": 0.0,
+      "playId": "40186283653"
+    },
+    {
+      "homeWinPercentage": 0.3589,
+      "tiePercentage": 0.0,
+      "playId": "40186283657"
+    },
+    {
+      "homeWinPercentage": 0.3005,
+      "tiePercentage": 0.0,
+      "playId": "40186283661"
+    },
+    {
+      "homeWinPercentage": 0.2777,
+      "tiePercentage": 0.0,
+      "playId": "40186283667"
+    },
+    {
+      "homeWinPercentage": 0.2804,
+      "tiePercentage": 0.0,
+      "playId": "40186283671"
+    },
+    {
+      "homeWinPercentage": 0.2763,
+      "tiePercentage": 0.0,
+      "playId": "40186283675"
+    },
+    {
+      "homeWinPercentage": 0.2633,
+      "tiePercentage": 0.0,
+      "playId": "40186283679"
+    },
+    {
+      "homeWinPercentage": 0.2633,
+      "tiePercentage": 0.0,
+      "playId": "40186283683"
+    },
+    {
+      "homeWinPercentage": 0.2754,
+      "tiePercentage": 0.0,
+      "playId": "40186283687"
+    },
+    {
+      "homeWinPercentage": 0.307,
+      "tiePercentage": 0.0,
+      "playId": "40186283690"
+    },
+    {
+      "homeWinPercentage": 0.3058,
+      "tiePercentage": 0.0,
+      "playId": "40186283696"
+    },
+    {
+      "homeWinPercentage": 0.3053,
+      "tiePercentage": 0.0,
+      "playId": "40186283697"
+    },
+    {
+      "homeWinPercentage": 0.2892,
+      "tiePercentage": 0.0,
+      "playId": "401862836101"
+    },
+    {
+      "homeWinPercentage": 0.2637,
+      "tiePercentage": 0.0,
+      "playId": "401862836104"
+    },
+    {
+      "homeWinPercentage": 0.266,
+      "tiePercentage": 0.0,
+      "playId": "401862836108"
+    },
+    {
+      "homeWinPercentage": 0.327,
+      "tiePercentage": 0.0,
+      "playId": "401862836112"
+    },
+    {
+      "homeWinPercentage": 0.2965,
+      "tiePercentage": 0.0,
+      "playId": "401862836122"
+    },
+    {
+      "homeWinPercentage": 0.2957,
+      "tiePercentage": 0.0,
+      "playId": "401862836125"
+    },
+    {
+      "homeWinPercentage": 0.3244,
+      "tiePercentage": 0.0,
+      "playId": "401862836129"
+    },
+    {
+      "homeWinPercentage": 0.3193,
+      "tiePercentage": 0.0,
+      "playId": "401862836132"
+    },
+    {
+      "homeWinPercentage": 0.304,
+      "tiePercentage": 0.0,
+      "playId": "401862836138"
+    },
+    {
+      "homeWinPercentage": 0.2914,
+      "tiePercentage": 0.0,
+      "playId": "401862836141"
+    },
+    {
+      "homeWinPercentage": 0.2752,
+      "tiePercentage": 0.0,
+      "playId": "401862836144"
+    },
+    {
+      "homeWinPercentage": 0.2982,
+      "tiePercentage": 0.0,
+      "playId": "401862836147"
+    },
+    {
+      "homeWinPercentage": 0.2839,
+      "tiePercentage": 0.0,
+      "playId": "401862836151"
+    },
+    {
+      "homeWinPercentage": 0.2928,
+      "tiePercentage": 0.0,
+      "playId": "401862836155"
+    },
+    {
+      "homeWinPercentage": 0.301,
+      "tiePercentage": 0.0,
+      "playId": "401862836159"
+    },
+    {
+      "homeWinPercentage": 0.2686,
+      "tiePercentage": 0.0,
+      "playId": "401862836163"
+    },
+    {
+      "homeWinPercentage": 0.2356,
+      "tiePercentage": 0.0,
+      "playId": "401862836168"
+    },
+    {
+      "homeWinPercentage": 0.2417,
+      "tiePercentage": 0.0,
+      "playId": "401862836173"
+    },
+    {
+      "homeWinPercentage": 0.2089,
+      "tiePercentage": 0.0,
+      "playId": "401862836177"
+    },
+    {
+      "homeWinPercentage": 0.2163,
+      "tiePercentage": 0.0,
+      "playId": "401862836182"
+    },
+    {
+      "homeWinPercentage": 0.2164,
+      "tiePercentage": 0.0,
+      "playId": "401862836188"
+    },
+    {
+      "homeWinPercentage": 0.2126,
+      "tiePercentage": 0.0,
+      "playId": "401862836192"
+    },
+    {
+      "homeWinPercentage": 0.2645,
+      "tiePercentage": 0.0,
+      "playId": "401862836198"
+    },
+    {
+      "homeWinPercentage": 0.1821,
+      "tiePercentage": 0.0,
+      "playId": "401862836204"
+    },
+    {
+      "homeWinPercentage": 0.0851,
+      "tiePercentage": 0.0,
+      "playId": "401862836211"
+    },
+    {
+      "homeWinPercentage": 0.0867,
+      "tiePercentage": 0.0,
+      "playId": "401862836220"
+    },
+    {
+      "homeWinPercentage": 0.0893,
+      "tiePercentage": 0.0,
+      "playId": "401862836223"
+    },
+    {
+      "homeWinPercentage": 0.0916,
+      "tiePercentage": 0.0,
+      "playId": "401862836227"
+    },
+    {
+      "homeWinPercentage": 0.0869,
+      "tiePercentage": 0.0,
+      "playId": "401862836231"
+    },
+    {
+      "homeWinPercentage": 0.0858,
+      "tiePercentage": 0.0,
+      "playId": "401862836234"
+    },
+    {
+      "homeWinPercentage": 0.0977,
+      "tiePercentage": 0.0,
+      "playId": "401862836238"
+    },
+    {
+      "homeWinPercentage": 0.107,
+      "tiePercentage": 0.0,
+      "playId": "401862836243"
+    },
+    {
+      "homeWinPercentage": 0.0981,
+      "tiePercentage": 0.0,
+      "playId": "401862836247"
+    },
+    {
+      "homeWinPercentage": 0.1125,
+      "tiePercentage": 0.0,
+      "playId": "401862836251"
+    },
+    {
+      "homeWinPercentage": 0.1156,
+      "tiePercentage": 0.0,
+      "playId": "401862836256"
+    },
+    {
+      "homeWinPercentage": 0.1389,
+      "tiePercentage": 0.0,
+      "playId": "401862836260"
+    },
+    {
+      "homeWinPercentage": 0.1304,
+      "tiePercentage": 0.0,
+      "playId": "401862836265"
+    },
+    {
+      "homeWinPercentage": 0.1199,
+      "tiePercentage": 0.0,
+      "playId": "401862836268"
+    },
+    {
+      "homeWinPercentage": 0.1612,
+      "tiePercentage": 0.0,
+      "playId": "401862836271"
+    },
+    {
+      "homeWinPercentage": 0.1606,
+      "tiePercentage": 0.0,
+      "playId": "401862836278"
+    },
+    {
+      "homeWinPercentage": 0.1758,
+      "tiePercentage": 0.0,
+      "playId": "401862836281"
+    },
+    {
+      "homeWinPercentage": 0.164,
+      "tiePercentage": 0.0,
+      "playId": "401862836286"
+    },
+    {
+      "homeWinPercentage": 0.1637,
+      "tiePercentage": 0.0,
+      "playId": "401862836292"
+    },
+    {
+      "homeWinPercentage": 0.1517,
+      "tiePercentage": 0.0,
+      "playId": "401862836290"
+    },
+    {
+      "homeWinPercentage": 0.1597,
+      "tiePercentage": 0.0,
+      "playId": "401862836295"
+    },
+    {
+      "homeWinPercentage": 0.1682,
+      "tiePercentage": 0.0,
+      "playId": "401862836298"
+    },
+    {
+      "homeWinPercentage": 0.1775,
+      "tiePercentage": 0.0,
+      "playId": "401862836303"
+    },
+    {
+      "homeWinPercentage": 0.1674,
+      "tiePercentage": 0.0,
+      "playId": "401862836307"
+    },
+    {
+      "homeWinPercentage": 0.1672,
+      "tiePercentage": 0.0,
+      "playId": "401862836311"
+    },
+    {
+      "homeWinPercentage": 0.1591,
+      "tiePercentage": 0.0,
+      "playId": "401862836315"
+    },
+    {
+      "homeWinPercentage": 0.1498,
+      "tiePercentage": 0.0,
+      "playId": "401862836318"
+    },
+    {
+      "homeWinPercentage": 0.1591,
+      "tiePercentage": 0.0,
+      "playId": "401862836321"
+    },
+    {
+      "homeWinPercentage": 0.1759,
+      "tiePercentage": 0.0,
+      "playId": "401862836324"
+    },
+    {
+      "homeWinPercentage": 0.1784,
+      "tiePercentage": 0.0,
+      "playId": "401862836329"
+    },
+    {
+      "homeWinPercentage": 0.1862,
+      "tiePercentage": 0.0,
+      "playId": "401862836335"
+    },
+    {
+      "homeWinPercentage": 0.1939,
+      "tiePercentage": 0.0,
+      "playId": "401862836339"
+    },
+    {
+      "homeWinPercentage": 0.1815,
+      "tiePercentage": 0.0,
+      "playId": "401862836343"
+    },
+    {
+      "homeWinPercentage": 0.163,
+      "tiePercentage": 0.0,
+      "playId": "401862836347"
+    },
+    {
+      "homeWinPercentage": 0.1607,
+      "tiePercentage": 0.0,
+      "playId": "401862836353"
+    },
+    {
+      "homeWinPercentage": 0.1724,
+      "tiePercentage": 0.0,
+      "playId": "401862836351"
+    },
+    {
+      "homeWinPercentage": 0.2831,
+      "tiePercentage": 0.0,
+      "playId": "401862836356"
+    },
+    {
+      "homeWinPercentage": 0.2831,
+      "tiePercentage": 0.0,
+      "playId": "401862836362"
+    },
+    {
+      "homeWinPercentage": 0.2588,
+      "tiePercentage": 0.0,
+      "playId": "401862836366"
+    },
+    {
+      "homeWinPercentage": 0.2583,
+      "tiePercentage": 0.0,
+      "playId": "401862836372"
+    },
+    {
+      "homeWinPercentage": 0.2249,
+      "tiePercentage": 0.0,
+      "playId": "401862836370"
+    },
+    {
+      "homeWinPercentage": 0.224,
+      "tiePercentage": 0.0,
+      "playId": "401862836378"
+    },
+    {
+      "homeWinPercentage": 0.3457,
+      "tiePercentage": 0.0,
+      "playId": "401862836376"
+    },
+    {
+      "homeWinPercentage": 0.3528,
+      "tiePercentage": 0.0,
+      "playId": "401862836388"
+    },
+    {
+      "homeWinPercentage": 0.356,
+      "tiePercentage": 0.0,
+      "playId": "401862836391"
+    },
+    {
+      "homeWinPercentage": 0.2895,
+      "tiePercentage": 0.0,
+      "playId": "401862836396"
+    },
+    {
+      "homeWinPercentage": 0.2778,
+      "tiePercentage": 0.0,
+      "playId": "401862836400"
+    },
+    {
+      "homeWinPercentage": 0.343,
+      "tiePercentage": 0.0,
+      "playId": "401862836403"
+    },
+    {
+      "homeWinPercentage": 0.3691,
+      "tiePercentage": 0.0,
+      "playId": "401862836409"
+    },
+    {
+      "homeWinPercentage": 0.3255,
+      "tiePercentage": 0.0,
+      "playId": "401862836414"
+    },
+    {
+      "homeWinPercentage": 0.3534,
+      "tiePercentage": 0.0,
+      "playId": "401862836420"
+    },
+    {
+      "homeWinPercentage": 0.3618,
+      "tiePercentage": 0.0,
+      "playId": "401862836424"
+    },
+    {
+      "homeWinPercentage": 0.3814,
+      "tiePercentage": 0.0,
+      "playId": "401862836428"
+    },
+    {
+      "homeWinPercentage": 0.3876,
+      "tiePercentage": 0.0,
+      "playId": "401862836433"
+    },
+    {
+      "homeWinPercentage": 0.3852,
+      "tiePercentage": 0.0,
+      "playId": "401862836438"
+    },
+    {
+      "homeWinPercentage": 0.385,
+      "tiePercentage": 0.0,
+      "playId": "401862836443"
+    },
+    {
+      "homeWinPercentage": 0.3555,
+      "tiePercentage": 0.0,
+      "playId": "401862836447"
+    },
+    {
+      "homeWinPercentage": 0.2953,
+      "tiePercentage": 0.0,
+      "playId": "401862836454"
+    },
+    {
+      "homeWinPercentage": 0.2521,
+      "tiePercentage": 0.0,
+      "playId": "401862836458"
+    },
+    {
+      "homeWinPercentage": 0.2238,
+      "tiePercentage": 0.0,
+      "playId": "401862836463"
+    },
+    {
+      "homeWinPercentage": 0.2425,
+      "tiePercentage": 0.0,
+      "playId": "401862836467"
+    },
+    {
+      "homeWinPercentage": 0.2534,
+      "tiePercentage": 0.0,
+      "playId": "401862836471"
+    },
+    {
+      "homeWinPercentage": 0.2983,
+      "tiePercentage": 0.0,
+      "playId": "401862836475"
+    },
+    {
+      "homeWinPercentage": 0.2883,
+      "tiePercentage": 0.0,
+      "playId": "401862836478"
+    },
+    {
+      "homeWinPercentage": 0.2548,
+      "tiePercentage": 0.0,
+      "playId": "401862836481"
+    },
+    {
+      "homeWinPercentage": 0.2942,
+      "tiePercentage": 0.0,
+      "playId": "401862836485"
+    },
+    {
+      "homeWinPercentage": 0.2804,
+      "tiePercentage": 0.0,
+      "playId": "401862836489"
+    },
+    {
+      "homeWinPercentage": 0.263,
+      "tiePercentage": 0.0,
+      "playId": "401862836493"
+    },
+    {
+      "homeWinPercentage": 0.24,
+      "tiePercentage": 0.0,
+      "playId": "401862836496"
+    },
+    {
+      "homeWinPercentage": 0.2415,
+      "tiePercentage": 0.0,
+      "playId": "401862836499"
+    },
+    {
+      "homeWinPercentage": 0.241,
+      "tiePercentage": 0.0,
+      "playId": "401862836503"
+    },
+    {
+      "homeWinPercentage": 0.2471,
+      "tiePercentage": 0.0,
+      "playId": "401862836507"
+    },
+    {
+      "homeWinPercentage": 0.2131,
+      "tiePercentage": 0.0,
+      "playId": "401862836511"
+    },
+    {
+      "homeWinPercentage": 0.2579,
+      "tiePercentage": 0.0,
+      "playId": "401862836535"
+    },
+    {
+      "homeWinPercentage": 0.2678,
+      "tiePercentage": 0.0,
+      "playId": "401862836520"
+    },
+    {
+      "homeWinPercentage": 0.2845,
+      "tiePercentage": 0.0,
+      "playId": "401862836525"
+    },
+    {
+      "homeWinPercentage": 0.2573,
+      "tiePercentage": 0.0,
+      "playId": "401862836529"
+    },
+    {
+      "homeWinPercentage": 0.2555,
+      "tiePercentage": 0.0,
+      "playId": "401862836533"
+    },
+    {
+      "homeWinPercentage": 0.2442,
+      "tiePercentage": 0.0,
+      "playId": "401862836540"
+    },
+    {
+      "homeWinPercentage": 0.2434,
+      "tiePercentage": 0.0,
+      "playId": "401862836544"
+    },
+    {
+      "homeWinPercentage": 0.1912,
+      "tiePercentage": 0.0,
+      "playId": "401862836548"
+    },
+    {
+      "homeWinPercentage": 0.3034,
+      "tiePercentage": 0.0,
+      "playId": "401862836554"
+    },
+    {
+      "homeWinPercentage": 0.2208,
+      "tiePercentage": 0.0,
+      "playId": "401862836561"
+    },
+    {
+      "homeWinPercentage": 0.21,
+      "tiePercentage": 0.0,
+      "playId": "401862836565"
+    },
+    {
+      "homeWinPercentage": 0.1942,
+      "tiePercentage": 0.0,
+      "playId": "401862836569"
+    },
+    {
+      "homeWinPercentage": 0.1995,
+      "tiePercentage": 0.0,
+      "playId": "401862836573"
+    },
+    {
+      "homeWinPercentage": 0.1988,
+      "tiePercentage": 0.0,
+      "playId": "401862836579"
+    },
+    {
+      "homeWinPercentage": 0.2166,
+      "tiePercentage": 0.0,
+      "playId": "401862836583"
+    },
+    {
+      "homeWinPercentage": 0.237,
+      "tiePercentage": 0.0,
+      "playId": "401862836588"
+    },
+    {
+      "homeWinPercentage": 0.2707,
+      "tiePercentage": 0.0,
+      "playId": "401862836592"
+    },
+    {
+      "homeWinPercentage": 0.2461,
+      "tiePercentage": 0.0,
+      "playId": "401862836597"
+    },
+    {
+      "homeWinPercentage": 0.1737,
+      "tiePercentage": 0.0,
+      "playId": "401862836601"
+    },
+    {
+      "homeWinPercentage": 0.1638,
+      "tiePercentage": 0.0,
+      "playId": "401862836606"
+    },
+    {
+      "homeWinPercentage": 0.1647,
+      "tiePercentage": 0.0,
+      "playId": "401862836611"
+    },
+    {
+      "homeWinPercentage": 0.1596,
+      "tiePercentage": 0.0,
+      "playId": "401862836615"
+    },
+    {
+      "homeWinPercentage": 0.2099,
+      "tiePercentage": 0.0,
+      "playId": "401862836619"
+    },
+    {
+      "homeWinPercentage": 0.3422,
+      "tiePercentage": 0.0,
+      "playId": "401862836728"
+    },
+    {
+      "homeWinPercentage": 0.2877,
+      "tiePercentage": 0.0,
+      "playId": "401862836757"
+    },
+    {
+      "homeWinPercentage": 0.1741,
+      "tiePercentage": 0.0,
+      "playId": "401862836640"
+    },
+    {
+      "homeWinPercentage": 0.1424,
+      "tiePercentage": 0.0,
+      "playId": "401862836643"
+    },
+    {
+      "homeWinPercentage": 0.2955,
+      "tiePercentage": 0.0,
+      "playId": "401862836646"
+    },
+    {
+      "homeWinPercentage": 0.341,
+      "tiePercentage": 0.0,
+      "playId": "401862836654"
+    },
+    {
+      "homeWinPercentage": 0.3293,
+      "tiePercentage": 0.0,
+      "playId": "401862836658"
+    },
+    {
+      "homeWinPercentage": 0.2942,
+      "tiePercentage": 0.0,
+      "playId": "401862836661"
+    },
+    {
+      "homeWinPercentage": 0.2399,
+      "tiePercentage": 0.0,
+      "playId": "401862836664"
+    },
+    {
+      "homeWinPercentage": 0.275,
+      "tiePercentage": 0.0,
+      "playId": "401862836667"
+    },
+    {
+      "homeWinPercentage": 0.2793,
+      "tiePercentage": 0.0,
+      "playId": "401862836670"
+    },
+    {
+      "homeWinPercentage": 0.3111,
+      "tiePercentage": 0.0,
+      "playId": "401862836683"
+    },
+    {
+      "homeWinPercentage": 0.3072,
+      "tiePercentage": 0.0,
+      "playId": "401862836686"
+    },
+    {
+      "homeWinPercentage": 0.239,
+      "tiePercentage": 0.0,
+      "playId": "401862836691"
+    },
+    {
+      "homeWinPercentage": 0.2579,
+      "tiePercentage": 0.0,
+      "playId": "401862836696"
+    },
+    {
+      "homeWinPercentage": 0.255,
+      "tiePercentage": 0.0,
+      "playId": "401862836700"
+    },
+    {
+      "homeWinPercentage": 0.3312,
+      "tiePercentage": 0.0,
+      "playId": "401862836704"
+    },
+    {
+      "homeWinPercentage": 0.3287,
+      "tiePercentage": 0.0,
+      "playId": "401862836710"
+    },
+    {
+      "homeWinPercentage": 0.1461,
+      "tiePercentage": 0.0,
+      "playId": "401862836708"
+    },
+    {
+      "homeWinPercentage": 0.151,
+      "tiePercentage": 0.0,
+      "playId": "401862836714"
+    },
+    {
+      "homeWinPercentage": 0.1559,
+      "tiePercentage": 0.0,
+      "playId": "401862836718"
+    },
+    {
+      "homeWinPercentage": 0.1491,
+      "tiePercentage": 0.0,
+      "playId": "401862836724"
+    },
+    {
+      "homeWinPercentage": 0.0696,
+      "tiePercentage": 0.0,
+      "playId": "401862836722"
+    },
+    {
+      "homeWinPercentage": 0.0712,
+      "tiePercentage": 0.0,
+      "playId": "401862836734"
+    },
+    {
+      "homeWinPercentage": 0.1705,
+      "tiePercentage": 0.0,
+      "playId": "401862836738"
+    },
+    {
+      "homeWinPercentage": 0.158,
+      "tiePercentage": 0.0,
+      "playId": "401862836746"
+    },
+    {
+      "homeWinPercentage": 0.1345,
+      "tiePercentage": 0.0,
+      "playId": "401862836750"
+    },
+    {
+      "homeWinPercentage": 0.1178,
+      "tiePercentage": 0.0,
+      "playId": "401862836756"
+    },
+    {
+      "homeWinPercentage": 0.1908,
+      "tiePercentage": 0.0,
+      "playId": "401862836754"
+    },
+    {
+      "homeWinPercentage": 0.3277,
+      "tiePercentage": 0.0,
+      "playId": "401862836765"
+    },
+    {
+      "homeWinPercentage": 0.5544,
+      "tiePercentage": 0.0,
+      "playId": "401862836770"
+    },
+    {
+      "homeWinPercentage": 0.554,
+      "tiePercentage": 0.0,
+      "playId": "401862836777"
+    },
+    {
+      "homeWinPercentage": 0.4498,
+      "tiePercentage": 0.0,
+      "playId": "401862836775"
+    },
+    {
+      "homeWinPercentage": 0.2783,
+      "tiePercentage": 0.0,
+      "playId": "401862836780"
+    },
+    {
+      "homeWinPercentage": 0.2624,
+      "tiePercentage": 0.0,
+      "playId": "401862836785"
+    },
+    {
+      "homeWinPercentage": 0.2936,
+      "tiePercentage": 0.0,
+      "playId": "401862836783"
+    },
+    {
+      "homeWinPercentage": 0.1413,
+      "tiePercentage": 0.0,
+      "playId": "401862836787"
+    },
+    {
+      "homeWinPercentage": 0.001,
+      "tiePercentage": 0.0,
+      "playId": "401862836790"
+    },
+    {
+      "homeWinPercentage": 0.001,
+      "tiePercentage": 0.0,
+      "playId": "401862836795"
+    },
+    {
+      "homeWinPercentage": 0.001,
+      "tiePercentage": 0.0,
+      "playId": "401862836801"
+    },
+    {
+      "homeWinPercentage": 0.0405,
+      "tiePercentage": 0.0,
+      "playId": "401862836799"
+    },
+    {
+      "homeWinPercentage": 0.0,
+      "tiePercentage": 0.0,
+      "playId": "401862836806"
+    },
+    {
+      "homeWinPercentage": 0.0,
+      "tiePercentage": 0.0,
+      "playId": "401862836804"
+    },
+    {
+      "homeWinPercentage": 0.0,
+      "tiePercentage": 0.0,
+      "playId": "401862836810"
+    }
+  ],
   "article": {
     "id": 50559595,
     "nowId": "1-50559595",
@@ -23883,456 +25578,6 @@
     },
     "premium": false
   },
-  "scoringPlays": [
-    {
-      "id": "401862836204",
-      "type": {
-        "id": "68",
-        "text": "Rushing Touchdown",
-        "abbreviation": "TD"
-      },
-      "text": "A'Marion Peterson 1 Yd Run (Michael Petro Kick)",
-      "awayScore": 7,
-      "homeScore": 0,
-      "period": {
-        "number": 2
-      },
-      "clock": {
-        "value": 839.0,
-        "displayValue": "13:59"
-      },
-      "team": {
-        "id": "2636",
-        "uid": "s:20~l:23~t:2636",
-        "displayName": "UTSA Roadrunners",
-        "abbreviation": "UTSA",
-        "links": [
-          {
-            "href": "https://www.espn.com/college-football/team/_/id/2636/utsa-roadrunners",
-            "text": "Clubhouse"
-          },
-          {
-            "href": "https://www.espn.com/college-football/team/schedule/_/id/2636",
-            "text": "Schedule"
-          }
-        ],
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
-        "logos": [
-          {
-            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
-            "width": 500,
-            "height": 500,
-            "alt": "",
-            "rel": [
-              "full",
-              "default"
-            ],
-            "lastUpdated": "2025-12-23T22:08Z"
-          },
-          {
-            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2636.png",
-            "width": 500,
-            "height": 500,
-            "alt": "",
-            "rel": [
-              "full",
-              "dark"
-            ],
-            "lastUpdated": "2025-12-23T22:08Z"
-          }
-        ]
-      },
-      "scoringType": {
-        "name": "touchdown",
-        "displayName": "Touchdown",
-        "abbreviation": "TD"
-      }
-    },
-    {
-      "id": "401862836211",
-      "type": {
-        "id": "39",
-        "text": "Fumble Return Touchdown",
-        "abbreviation": "TD"
-      },
-      "text": "Jamel Hardy Jr. 0 Yd Fumble Return (Michael Petro Kick)",
-      "awayScore": 14,
-      "homeScore": 0,
-      "period": {
-        "number": 2
-      },
-      "clock": {
-        "value": 824.0,
-        "displayValue": "13:44"
-      },
-      "team": {
-        "id": "2636",
-        "uid": "s:20~l:23~t:2636",
-        "displayName": "UTSA Roadrunners",
-        "abbreviation": "UTSA",
-        "links": [
-          {
-            "href": "https://www.espn.com/college-football/team/_/id/2636/utsa-roadrunners",
-            "text": "Clubhouse"
-          },
-          {
-            "href": "https://www.espn.com/college-football/team/schedule/_/id/2636",
-            "text": "Schedule"
-          }
-        ],
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
-        "logos": [
-          {
-            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
-            "width": 500,
-            "height": 500,
-            "alt": "",
-            "rel": [
-              "full",
-              "default"
-            ],
-            "lastUpdated": "2025-12-23T22:08Z"
-          },
-          {
-            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2636.png",
-            "width": 500,
-            "height": 500,
-            "alt": "",
-            "rel": [
-              "full",
-              "dark"
-            ],
-            "lastUpdated": "2025-12-23T22:08Z"
-          }
-        ]
-      },
-      "scoringType": {
-        "name": "touchdown",
-        "displayName": "Touchdown",
-        "abbreviation": "TD"
-      }
-    },
-    {
-      "id": "401862836271",
-      "type": {
-        "id": "68",
-        "text": "Rushing Touchdown",
-        "abbreviation": "TD"
-      },
-      "text": "Rod Robinson II 11 Yd Run (Jonah Delange Kick)",
-      "awayScore": 14,
-      "homeScore": 7,
-      "period": {
-        "number": 2
-      },
-      "clock": {
-        "value": 478.0,
-        "displayValue": "7:58"
-      },
-      "team": {
-        "id": "5",
-        "uid": "s:20~l:23~t:5",
-        "displayName": "UAB Blazers",
-        "abbreviation": "UAB",
-        "links": [
-          {
-            "href": "https://www.espn.com/college-football/team/_/id/5/uab-blazers",
-            "text": "Clubhouse"
-          },
-          {
-            "href": "https://www.espn.com/college-football/team/schedule/_/id/5",
-            "text": "Schedule"
-          }
-        ],
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
-        "logos": [
-          {
-            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
-            "width": 500,
-            "height": 500,
-            "alt": "",
-            "rel": [
-              "full",
-              "default"
-            ],
-            "lastUpdated": "2026-07-01T04:35Z"
-          },
-          {
-            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/5.png",
-            "width": 500,
-            "height": 500,
-            "alt": "",
-            "rel": [
-              "full",
-              "dark"
-            ],
-            "lastUpdated": "2026-07-01T04:34Z"
-          }
-        ]
-      },
-      "scoringType": {
-        "name": "touchdown",
-        "displayName": "Touchdown",
-        "abbreviation": "TD"
-      }
-    },
-    {
-      "id": "401862836376",
-      "type": {
-        "id": "68",
-        "text": "Rushing Touchdown",
-        "abbreviation": "TD"
-      },
-      "text": "Rod Robinson II 1 Yd Run (Jonah Delange Kick)",
-      "awayScore": 14,
-      "homeScore": 14,
-      "period": {
-        "number": 2
-      },
-      "clock": {
-        "value": 41.0,
-        "displayValue": "0:41"
-      },
-      "team": {
-        "id": "5",
-        "uid": "s:20~l:23~t:5",
-        "displayName": "UAB Blazers",
-        "abbreviation": "UAB",
-        "links": [
-          {
-            "href": "https://www.espn.com/college-football/team/_/id/5/uab-blazers",
-            "text": "Clubhouse"
-          },
-          {
-            "href": "https://www.espn.com/college-football/team/schedule/_/id/5",
-            "text": "Schedule"
-          }
-        ],
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
-        "logos": [
-          {
-            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
-            "width": 500,
-            "height": 500,
-            "alt": "",
-            "rel": [
-              "full",
-              "default"
-            ],
-            "lastUpdated": "2026-07-01T04:35Z"
-          },
-          {
-            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/5.png",
-            "width": 500,
-            "height": 500,
-            "alt": "",
-            "rel": [
-              "full",
-              "dark"
-            ],
-            "lastUpdated": "2026-07-01T04:34Z"
-          }
-        ]
-      },
-      "scoringType": {
-        "name": "touchdown",
-        "displayName": "Touchdown",
-        "abbreviation": "TD"
-      }
-    },
-    {
-      "id": "401862836478",
-      "type": {
-        "id": "59",
-        "text": "Field Goal Good",
-        "abbreviation": "FG"
-      },
-      "text": "Michael Petro 26 Yd Field Goal  ",
-      "awayScore": 17,
-      "homeScore": 14,
-      "period": {
-        "number": 3
-      },
-      "clock": {
-        "value": 571.0,
-        "displayValue": "9:31"
-      },
-      "team": {
-        "id": "2636",
-        "uid": "s:20~l:23~t:2636",
-        "displayName": "UTSA Roadrunners",
-        "abbreviation": "UTSA",
-        "links": [
-          {
-            "href": "https://www.espn.com/college-football/team/_/id/2636/utsa-roadrunners",
-            "text": "Clubhouse"
-          },
-          {
-            "href": "https://www.espn.com/college-football/team/schedule/_/id/2636",
-            "text": "Schedule"
-          }
-        ],
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
-        "logos": [
-          {
-            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
-            "width": 500,
-            "height": 500,
-            "alt": "",
-            "rel": [
-              "full",
-              "default"
-            ],
-            "lastUpdated": "2025-12-23T22:08Z"
-          },
-          {
-            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2636.png",
-            "width": 500,
-            "height": 500,
-            "alt": "",
-            "rel": [
-              "full",
-              "dark"
-            ],
-            "lastUpdated": "2025-12-23T22:08Z"
-          }
-        ]
-      },
-      "scoringType": {
-        "name": "field-goal",
-        "displayName": "Field Goal",
-        "abbreviation": "FG"
-      }
-    },
-    {
-      "id": "401862836601",
-      "type": {
-        "id": "20",
-        "text": "Safety",
-        "abbreviation": "SF"
-      },
-      "text": "Team Safety ",
-      "awayScore": 19,
-      "homeScore": 14,
-      "period": {
-        "number": 4
-      },
-      "clock": {
-        "value": 812.0,
-        "displayValue": "13:32"
-      },
-      "team": {
-        "id": "2636",
-        "uid": "s:20~l:23~t:2636",
-        "displayName": "UTSA Roadrunners",
-        "abbreviation": "UTSA",
-        "links": [
-          {
-            "href": "https://www.espn.com/college-football/team/_/id/2636/utsa-roadrunners",
-            "text": "Clubhouse"
-          },
-          {
-            "href": "https://www.espn.com/college-football/team/schedule/_/id/2636",
-            "text": "Schedule"
-          }
-        ],
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
-        "logos": [
-          {
-            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
-            "width": 500,
-            "height": 500,
-            "alt": "",
-            "rel": [
-              "full",
-              "default"
-            ],
-            "lastUpdated": "2025-12-23T22:08Z"
-          },
-          {
-            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2636.png",
-            "width": 500,
-            "height": 500,
-            "alt": "",
-            "rel": [
-              "full",
-              "dark"
-            ],
-            "lastUpdated": "2025-12-23T22:08Z"
-          }
-        ]
-      },
-      "scoringType": {
-        "name": "safety",
-        "displayName": "Safety",
-        "abbreviation": "SF"
-      }
-    },
-    {
-      "id": "401862836667",
-      "type": {
-        "id": "59",
-        "text": "Field Goal Good",
-        "abbreviation": "FG"
-      },
-      "text": "Jonah Delange 39 Yd Field Goal  ",
-      "awayScore": 19,
-      "homeScore": 17,
-      "period": {
-        "number": 4
-      },
-      "clock": {
-        "value": 576.0,
-        "displayValue": "9:36"
-      },
-      "team": {
-        "id": "5",
-        "uid": "s:20~l:23~t:5",
-        "displayName": "UAB Blazers",
-        "abbreviation": "UAB",
-        "links": [
-          {
-            "href": "https://www.espn.com/college-football/team/_/id/5/uab-blazers",
-            "text": "Clubhouse"
-          },
-          {
-            "href": "https://www.espn.com/college-football/team/schedule/_/id/5",
-            "text": "Schedule"
-          }
-        ],
-        "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
-        "logos": [
-          {
-            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
-            "width": 500,
-            "height": 500,
-            "alt": "",
-            "rel": [
-              "full",
-              "default"
-            ],
-            "lastUpdated": "2026-07-01T04:35Z"
-          },
-          {
-            "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/5.png",
-            "width": 500,
-            "height": 500,
-            "alt": "",
-            "rel": [
-              "full",
-              "dark"
-            ],
-            "lastUpdated": "2026-07-01T04:34Z"
-          }
-        ]
-      },
-      "scoringType": {
-        "name": "field-goal",
-        "displayName": "Field Goal",
-        "abbreviation": "FG"
-      }
-    }
-  ],
   "videos": [
     {
       "id": 50557209,
@@ -25352,943 +26597,6 @@
       }
     }
   ],
-  "winprobability": [
-    {
-      "homeWinPercentage": 0.2914,
-      "tiePercentage": 0.0,
-      "playId": "4018628362"
-    },
-    {
-      "homeWinPercentage": 0.2992,
-      "tiePercentage": 0.0,
-      "playId": "4018628363"
-    },
-    {
-      "homeWinPercentage": 0.2884,
-      "tiePercentage": 0.0,
-      "playId": "40186283614"
-    },
-    {
-      "homeWinPercentage": 0.2912,
-      "tiePercentage": 0.0,
-      "playId": "40186283618"
-    },
-    {
-      "homeWinPercentage": 0.2788,
-      "tiePercentage": 0.0,
-      "playId": "40186283622"
-    },
-    {
-      "homeWinPercentage": 0.3172,
-      "tiePercentage": 0.0,
-      "playId": "40186283625"
-    },
-    {
-      "homeWinPercentage": 0.311,
-      "tiePercentage": 0.0,
-      "playId": "40186283631"
-    },
-    {
-      "homeWinPercentage": 0.3144,
-      "tiePercentage": 0.0,
-      "playId": "40186283635"
-    },
-    {
-      "homeWinPercentage": 0.3336,
-      "tiePercentage": 0.0,
-      "playId": "40186283640"
-    },
-    {
-      "homeWinPercentage": 0.3387,
-      "tiePercentage": 0.0,
-      "playId": "40186283645"
-    },
-    {
-      "homeWinPercentage": 0.3502,
-      "tiePercentage": 0.0,
-      "playId": "40186283649"
-    },
-    {
-      "homeWinPercentage": 0.3622,
-      "tiePercentage": 0.0,
-      "playId": "40186283653"
-    },
-    {
-      "homeWinPercentage": 0.3589,
-      "tiePercentage": 0.0,
-      "playId": "40186283657"
-    },
-    {
-      "homeWinPercentage": 0.3005,
-      "tiePercentage": 0.0,
-      "playId": "40186283661"
-    },
-    {
-      "homeWinPercentage": 0.2777,
-      "tiePercentage": 0.0,
-      "playId": "40186283667"
-    },
-    {
-      "homeWinPercentage": 0.2804,
-      "tiePercentage": 0.0,
-      "playId": "40186283671"
-    },
-    {
-      "homeWinPercentage": 0.2763,
-      "tiePercentage": 0.0,
-      "playId": "40186283675"
-    },
-    {
-      "homeWinPercentage": 0.2633,
-      "tiePercentage": 0.0,
-      "playId": "40186283679"
-    },
-    {
-      "homeWinPercentage": 0.2633,
-      "tiePercentage": 0.0,
-      "playId": "40186283683"
-    },
-    {
-      "homeWinPercentage": 0.2754,
-      "tiePercentage": 0.0,
-      "playId": "40186283687"
-    },
-    {
-      "homeWinPercentage": 0.307,
-      "tiePercentage": 0.0,
-      "playId": "40186283690"
-    },
-    {
-      "homeWinPercentage": 0.3058,
-      "tiePercentage": 0.0,
-      "playId": "40186283696"
-    },
-    {
-      "homeWinPercentage": 0.3053,
-      "tiePercentage": 0.0,
-      "playId": "40186283697"
-    },
-    {
-      "homeWinPercentage": 0.2892,
-      "tiePercentage": 0.0,
-      "playId": "401862836101"
-    },
-    {
-      "homeWinPercentage": 0.2637,
-      "tiePercentage": 0.0,
-      "playId": "401862836104"
-    },
-    {
-      "homeWinPercentage": 0.266,
-      "tiePercentage": 0.0,
-      "playId": "401862836108"
-    },
-    {
-      "homeWinPercentage": 0.327,
-      "tiePercentage": 0.0,
-      "playId": "401862836112"
-    },
-    {
-      "homeWinPercentage": 0.2965,
-      "tiePercentage": 0.0,
-      "playId": "401862836122"
-    },
-    {
-      "homeWinPercentage": 0.2957,
-      "tiePercentage": 0.0,
-      "playId": "401862836125"
-    },
-    {
-      "homeWinPercentage": 0.3244,
-      "tiePercentage": 0.0,
-      "playId": "401862836129"
-    },
-    {
-      "homeWinPercentage": 0.3193,
-      "tiePercentage": 0.0,
-      "playId": "401862836132"
-    },
-    {
-      "homeWinPercentage": 0.304,
-      "tiePercentage": 0.0,
-      "playId": "401862836138"
-    },
-    {
-      "homeWinPercentage": 0.2914,
-      "tiePercentage": 0.0,
-      "playId": "401862836141"
-    },
-    {
-      "homeWinPercentage": 0.2752,
-      "tiePercentage": 0.0,
-      "playId": "401862836144"
-    },
-    {
-      "homeWinPercentage": 0.2982,
-      "tiePercentage": 0.0,
-      "playId": "401862836147"
-    },
-    {
-      "homeWinPercentage": 0.2839,
-      "tiePercentage": 0.0,
-      "playId": "401862836151"
-    },
-    {
-      "homeWinPercentage": 0.2928,
-      "tiePercentage": 0.0,
-      "playId": "401862836155"
-    },
-    {
-      "homeWinPercentage": 0.301,
-      "tiePercentage": 0.0,
-      "playId": "401862836159"
-    },
-    {
-      "homeWinPercentage": 0.2686,
-      "tiePercentage": 0.0,
-      "playId": "401862836163"
-    },
-    {
-      "homeWinPercentage": 0.2356,
-      "tiePercentage": 0.0,
-      "playId": "401862836168"
-    },
-    {
-      "homeWinPercentage": 0.2417,
-      "tiePercentage": 0.0,
-      "playId": "401862836173"
-    },
-    {
-      "homeWinPercentage": 0.2089,
-      "tiePercentage": 0.0,
-      "playId": "401862836177"
-    },
-    {
-      "homeWinPercentage": 0.2163,
-      "tiePercentage": 0.0,
-      "playId": "401862836182"
-    },
-    {
-      "homeWinPercentage": 0.2164,
-      "tiePercentage": 0.0,
-      "playId": "401862836188"
-    },
-    {
-      "homeWinPercentage": 0.2126,
-      "tiePercentage": 0.0,
-      "playId": "401862836192"
-    },
-    {
-      "homeWinPercentage": 0.2645,
-      "tiePercentage": 0.0,
-      "playId": "401862836198"
-    },
-    {
-      "homeWinPercentage": 0.1821,
-      "tiePercentage": 0.0,
-      "playId": "401862836204"
-    },
-    {
-      "homeWinPercentage": 0.0851,
-      "tiePercentage": 0.0,
-      "playId": "401862836211"
-    },
-    {
-      "homeWinPercentage": 0.0867,
-      "tiePercentage": 0.0,
-      "playId": "401862836220"
-    },
-    {
-      "homeWinPercentage": 0.0893,
-      "tiePercentage": 0.0,
-      "playId": "401862836223"
-    },
-    {
-      "homeWinPercentage": 0.0916,
-      "tiePercentage": 0.0,
-      "playId": "401862836227"
-    },
-    {
-      "homeWinPercentage": 0.0869,
-      "tiePercentage": 0.0,
-      "playId": "401862836231"
-    },
-    {
-      "homeWinPercentage": 0.0858,
-      "tiePercentage": 0.0,
-      "playId": "401862836234"
-    },
-    {
-      "homeWinPercentage": 0.0977,
-      "tiePercentage": 0.0,
-      "playId": "401862836238"
-    },
-    {
-      "homeWinPercentage": 0.107,
-      "tiePercentage": 0.0,
-      "playId": "401862836243"
-    },
-    {
-      "homeWinPercentage": 0.0981,
-      "tiePercentage": 0.0,
-      "playId": "401862836247"
-    },
-    {
-      "homeWinPercentage": 0.1125,
-      "tiePercentage": 0.0,
-      "playId": "401862836251"
-    },
-    {
-      "homeWinPercentage": 0.1156,
-      "tiePercentage": 0.0,
-      "playId": "401862836256"
-    },
-    {
-      "homeWinPercentage": 0.1389,
-      "tiePercentage": 0.0,
-      "playId": "401862836260"
-    },
-    {
-      "homeWinPercentage": 0.1304,
-      "tiePercentage": 0.0,
-      "playId": "401862836265"
-    },
-    {
-      "homeWinPercentage": 0.1199,
-      "tiePercentage": 0.0,
-      "playId": "401862836268"
-    },
-    {
-      "homeWinPercentage": 0.1612,
-      "tiePercentage": 0.0,
-      "playId": "401862836271"
-    },
-    {
-      "homeWinPercentage": 0.1606,
-      "tiePercentage": 0.0,
-      "playId": "401862836278"
-    },
-    {
-      "homeWinPercentage": 0.1758,
-      "tiePercentage": 0.0,
-      "playId": "401862836281"
-    },
-    {
-      "homeWinPercentage": 0.164,
-      "tiePercentage": 0.0,
-      "playId": "401862836286"
-    },
-    {
-      "homeWinPercentage": 0.1637,
-      "tiePercentage": 0.0,
-      "playId": "401862836292"
-    },
-    {
-      "homeWinPercentage": 0.1517,
-      "tiePercentage": 0.0,
-      "playId": "401862836290"
-    },
-    {
-      "homeWinPercentage": 0.1597,
-      "tiePercentage": 0.0,
-      "playId": "401862836295"
-    },
-    {
-      "homeWinPercentage": 0.1682,
-      "tiePercentage": 0.0,
-      "playId": "401862836298"
-    },
-    {
-      "homeWinPercentage": 0.1775,
-      "tiePercentage": 0.0,
-      "playId": "401862836303"
-    },
-    {
-      "homeWinPercentage": 0.1674,
-      "tiePercentage": 0.0,
-      "playId": "401862836307"
-    },
-    {
-      "homeWinPercentage": 0.1672,
-      "tiePercentage": 0.0,
-      "playId": "401862836311"
-    },
-    {
-      "homeWinPercentage": 0.1591,
-      "tiePercentage": 0.0,
-      "playId": "401862836315"
-    },
-    {
-      "homeWinPercentage": 0.1498,
-      "tiePercentage": 0.0,
-      "playId": "401862836318"
-    },
-    {
-      "homeWinPercentage": 0.1591,
-      "tiePercentage": 0.0,
-      "playId": "401862836321"
-    },
-    {
-      "homeWinPercentage": 0.1759,
-      "tiePercentage": 0.0,
-      "playId": "401862836324"
-    },
-    {
-      "homeWinPercentage": 0.1784,
-      "tiePercentage": 0.0,
-      "playId": "401862836329"
-    },
-    {
-      "homeWinPercentage": 0.1862,
-      "tiePercentage": 0.0,
-      "playId": "401862836335"
-    },
-    {
-      "homeWinPercentage": 0.1939,
-      "tiePercentage": 0.0,
-      "playId": "401862836339"
-    },
-    {
-      "homeWinPercentage": 0.1815,
-      "tiePercentage": 0.0,
-      "playId": "401862836343"
-    },
-    {
-      "homeWinPercentage": 0.163,
-      "tiePercentage": 0.0,
-      "playId": "401862836347"
-    },
-    {
-      "homeWinPercentage": 0.1607,
-      "tiePercentage": 0.0,
-      "playId": "401862836353"
-    },
-    {
-      "homeWinPercentage": 0.1724,
-      "tiePercentage": 0.0,
-      "playId": "401862836351"
-    },
-    {
-      "homeWinPercentage": 0.2831,
-      "tiePercentage": 0.0,
-      "playId": "401862836356"
-    },
-    {
-      "homeWinPercentage": 0.2831,
-      "tiePercentage": 0.0,
-      "playId": "401862836362"
-    },
-    {
-      "homeWinPercentage": 0.2588,
-      "tiePercentage": 0.0,
-      "playId": "401862836366"
-    },
-    {
-      "homeWinPercentage": 0.2583,
-      "tiePercentage": 0.0,
-      "playId": "401862836372"
-    },
-    {
-      "homeWinPercentage": 0.2249,
-      "tiePercentage": 0.0,
-      "playId": "401862836370"
-    },
-    {
-      "homeWinPercentage": 0.224,
-      "tiePercentage": 0.0,
-      "playId": "401862836378"
-    },
-    {
-      "homeWinPercentage": 0.3457,
-      "tiePercentage": 0.0,
-      "playId": "401862836376"
-    },
-    {
-      "homeWinPercentage": 0.3528,
-      "tiePercentage": 0.0,
-      "playId": "401862836388"
-    },
-    {
-      "homeWinPercentage": 0.356,
-      "tiePercentage": 0.0,
-      "playId": "401862836391"
-    },
-    {
-      "homeWinPercentage": 0.2895,
-      "tiePercentage": 0.0,
-      "playId": "401862836396"
-    },
-    {
-      "homeWinPercentage": 0.2778,
-      "tiePercentage": 0.0,
-      "playId": "401862836400"
-    },
-    {
-      "homeWinPercentage": 0.343,
-      "tiePercentage": 0.0,
-      "playId": "401862836403"
-    },
-    {
-      "homeWinPercentage": 0.3691,
-      "tiePercentage": 0.0,
-      "playId": "401862836409"
-    },
-    {
-      "homeWinPercentage": 0.3255,
-      "tiePercentage": 0.0,
-      "playId": "401862836414"
-    },
-    {
-      "homeWinPercentage": 0.3534,
-      "tiePercentage": 0.0,
-      "playId": "401862836420"
-    },
-    {
-      "homeWinPercentage": 0.3618,
-      "tiePercentage": 0.0,
-      "playId": "401862836424"
-    },
-    {
-      "homeWinPercentage": 0.3814,
-      "tiePercentage": 0.0,
-      "playId": "401862836428"
-    },
-    {
-      "homeWinPercentage": 0.3876,
-      "tiePercentage": 0.0,
-      "playId": "401862836433"
-    },
-    {
-      "homeWinPercentage": 0.3852,
-      "tiePercentage": 0.0,
-      "playId": "401862836438"
-    },
-    {
-      "homeWinPercentage": 0.385,
-      "tiePercentage": 0.0,
-      "playId": "401862836443"
-    },
-    {
-      "homeWinPercentage": 0.3555,
-      "tiePercentage": 0.0,
-      "playId": "401862836447"
-    },
-    {
-      "homeWinPercentage": 0.2953,
-      "tiePercentage": 0.0,
-      "playId": "401862836454"
-    },
-    {
-      "homeWinPercentage": 0.2521,
-      "tiePercentage": 0.0,
-      "playId": "401862836458"
-    },
-    {
-      "homeWinPercentage": 0.2238,
-      "tiePercentage": 0.0,
-      "playId": "401862836463"
-    },
-    {
-      "homeWinPercentage": 0.2425,
-      "tiePercentage": 0.0,
-      "playId": "401862836467"
-    },
-    {
-      "homeWinPercentage": 0.2534,
-      "tiePercentage": 0.0,
-      "playId": "401862836471"
-    },
-    {
-      "homeWinPercentage": 0.2983,
-      "tiePercentage": 0.0,
-      "playId": "401862836475"
-    },
-    {
-      "homeWinPercentage": 0.2883,
-      "tiePercentage": 0.0,
-      "playId": "401862836478"
-    },
-    {
-      "homeWinPercentage": 0.2548,
-      "tiePercentage": 0.0,
-      "playId": "401862836481"
-    },
-    {
-      "homeWinPercentage": 0.2942,
-      "tiePercentage": 0.0,
-      "playId": "401862836485"
-    },
-    {
-      "homeWinPercentage": 0.2804,
-      "tiePercentage": 0.0,
-      "playId": "401862836489"
-    },
-    {
-      "homeWinPercentage": 0.263,
-      "tiePercentage": 0.0,
-      "playId": "401862836493"
-    },
-    {
-      "homeWinPercentage": 0.24,
-      "tiePercentage": 0.0,
-      "playId": "401862836496"
-    },
-    {
-      "homeWinPercentage": 0.2415,
-      "tiePercentage": 0.0,
-      "playId": "401862836499"
-    },
-    {
-      "homeWinPercentage": 0.241,
-      "tiePercentage": 0.0,
-      "playId": "401862836503"
-    },
-    {
-      "homeWinPercentage": 0.2471,
-      "tiePercentage": 0.0,
-      "playId": "401862836507"
-    },
-    {
-      "homeWinPercentage": 0.2131,
-      "tiePercentage": 0.0,
-      "playId": "401862836511"
-    },
-    {
-      "homeWinPercentage": 0.2579,
-      "tiePercentage": 0.0,
-      "playId": "401862836535"
-    },
-    {
-      "homeWinPercentage": 0.2678,
-      "tiePercentage": 0.0,
-      "playId": "401862836520"
-    },
-    {
-      "homeWinPercentage": 0.2845,
-      "tiePercentage": 0.0,
-      "playId": "401862836525"
-    },
-    {
-      "homeWinPercentage": 0.2573,
-      "tiePercentage": 0.0,
-      "playId": "401862836529"
-    },
-    {
-      "homeWinPercentage": 0.2555,
-      "tiePercentage": 0.0,
-      "playId": "401862836533"
-    },
-    {
-      "homeWinPercentage": 0.2442,
-      "tiePercentage": 0.0,
-      "playId": "401862836540"
-    },
-    {
-      "homeWinPercentage": 0.2434,
-      "tiePercentage": 0.0,
-      "playId": "401862836544"
-    },
-    {
-      "homeWinPercentage": 0.1912,
-      "tiePercentage": 0.0,
-      "playId": "401862836548"
-    },
-    {
-      "homeWinPercentage": 0.3034,
-      "tiePercentage": 0.0,
-      "playId": "401862836554"
-    },
-    {
-      "homeWinPercentage": 0.2208,
-      "tiePercentage": 0.0,
-      "playId": "401862836561"
-    },
-    {
-      "homeWinPercentage": 0.21,
-      "tiePercentage": 0.0,
-      "playId": "401862836565"
-    },
-    {
-      "homeWinPercentage": 0.1942,
-      "tiePercentage": 0.0,
-      "playId": "401862836569"
-    },
-    {
-      "homeWinPercentage": 0.1995,
-      "tiePercentage": 0.0,
-      "playId": "401862836573"
-    },
-    {
-      "homeWinPercentage": 0.1988,
-      "tiePercentage": 0.0,
-      "playId": "401862836579"
-    },
-    {
-      "homeWinPercentage": 0.2166,
-      "tiePercentage": 0.0,
-      "playId": "401862836583"
-    },
-    {
-      "homeWinPercentage": 0.237,
-      "tiePercentage": 0.0,
-      "playId": "401862836588"
-    },
-    {
-      "homeWinPercentage": 0.2707,
-      "tiePercentage": 0.0,
-      "playId": "401862836592"
-    },
-    {
-      "homeWinPercentage": 0.2461,
-      "tiePercentage": 0.0,
-      "playId": "401862836597"
-    },
-    {
-      "homeWinPercentage": 0.1737,
-      "tiePercentage": 0.0,
-      "playId": "401862836601"
-    },
-    {
-      "homeWinPercentage": 0.1638,
-      "tiePercentage": 0.0,
-      "playId": "401862836606"
-    },
-    {
-      "homeWinPercentage": 0.1647,
-      "tiePercentage": 0.0,
-      "playId": "401862836611"
-    },
-    {
-      "homeWinPercentage": 0.1596,
-      "tiePercentage": 0.0,
-      "playId": "401862836615"
-    },
-    {
-      "homeWinPercentage": 0.2099,
-      "tiePercentage": 0.0,
-      "playId": "401862836619"
-    },
-    {
-      "homeWinPercentage": 0.3422,
-      "tiePercentage": 0.0,
-      "playId": "401862836728"
-    },
-    {
-      "homeWinPercentage": 0.2877,
-      "tiePercentage": 0.0,
-      "playId": "401862836757"
-    },
-    {
-      "homeWinPercentage": 0.1741,
-      "tiePercentage": 0.0,
-      "playId": "401862836640"
-    },
-    {
-      "homeWinPercentage": 0.1424,
-      "tiePercentage": 0.0,
-      "playId": "401862836643"
-    },
-    {
-      "homeWinPercentage": 0.2955,
-      "tiePercentage": 0.0,
-      "playId": "401862836646"
-    },
-    {
-      "homeWinPercentage": 0.341,
-      "tiePercentage": 0.0,
-      "playId": "401862836654"
-    },
-    {
-      "homeWinPercentage": 0.3293,
-      "tiePercentage": 0.0,
-      "playId": "401862836658"
-    },
-    {
-      "homeWinPercentage": 0.2942,
-      "tiePercentage": 0.0,
-      "playId": "401862836661"
-    },
-    {
-      "homeWinPercentage": 0.2399,
-      "tiePercentage": 0.0,
-      "playId": "401862836664"
-    },
-    {
-      "homeWinPercentage": 0.275,
-      "tiePercentage": 0.0,
-      "playId": "401862836667"
-    },
-    {
-      "homeWinPercentage": 0.2793,
-      "tiePercentage": 0.0,
-      "playId": "401862836670"
-    },
-    {
-      "homeWinPercentage": 0.3111,
-      "tiePercentage": 0.0,
-      "playId": "401862836683"
-    },
-    {
-      "homeWinPercentage": 0.3072,
-      "tiePercentage": 0.0,
-      "playId": "401862836686"
-    },
-    {
-      "homeWinPercentage": 0.239,
-      "tiePercentage": 0.0,
-      "playId": "401862836691"
-    },
-    {
-      "homeWinPercentage": 0.2579,
-      "tiePercentage": 0.0,
-      "playId": "401862836696"
-    },
-    {
-      "homeWinPercentage": 0.255,
-      "tiePercentage": 0.0,
-      "playId": "401862836700"
-    },
-    {
-      "homeWinPercentage": 0.3312,
-      "tiePercentage": 0.0,
-      "playId": "401862836704"
-    },
-    {
-      "homeWinPercentage": 0.3287,
-      "tiePercentage": 0.0,
-      "playId": "401862836710"
-    },
-    {
-      "homeWinPercentage": 0.1461,
-      "tiePercentage": 0.0,
-      "playId": "401862836708"
-    },
-    {
-      "homeWinPercentage": 0.151,
-      "tiePercentage": 0.0,
-      "playId": "401862836714"
-    },
-    {
-      "homeWinPercentage": 0.1559,
-      "tiePercentage": 0.0,
-      "playId": "401862836718"
-    },
-    {
-      "homeWinPercentage": 0.1491,
-      "tiePercentage": 0.0,
-      "playId": "401862836724"
-    },
-    {
-      "homeWinPercentage": 0.0696,
-      "tiePercentage": 0.0,
-      "playId": "401862836722"
-    },
-    {
-      "homeWinPercentage": 0.0712,
-      "tiePercentage": 0.0,
-      "playId": "401862836734"
-    },
-    {
-      "homeWinPercentage": 0.1705,
-      "tiePercentage": 0.0,
-      "playId": "401862836738"
-    },
-    {
-      "homeWinPercentage": 0.158,
-      "tiePercentage": 0.0,
-      "playId": "401862836746"
-    },
-    {
-      "homeWinPercentage": 0.1345,
-      "tiePercentage": 0.0,
-      "playId": "401862836750"
-    },
-    {
-      "homeWinPercentage": 0.1178,
-      "tiePercentage": 0.0,
-      "playId": "401862836756"
-    },
-    {
-      "homeWinPercentage": 0.1908,
-      "tiePercentage": 0.0,
-      "playId": "401862836754"
-    },
-    {
-      "homeWinPercentage": 0.3277,
-      "tiePercentage": 0.0,
-      "playId": "401862836765"
-    },
-    {
-      "homeWinPercentage": 0.5544,
-      "tiePercentage": 0.0,
-      "playId": "401862836770"
-    },
-    {
-      "homeWinPercentage": 0.554,
-      "tiePercentage": 0.0,
-      "playId": "401862836777"
-    },
-    {
-      "homeWinPercentage": 0.4498,
-      "tiePercentage": 0.0,
-      "playId": "401862836775"
-    },
-    {
-      "homeWinPercentage": 0.2783,
-      "tiePercentage": 0.0,
-      "playId": "401862836780"
-    },
-    {
-      "homeWinPercentage": 0.2624,
-      "tiePercentage": 0.0,
-      "playId": "401862836785"
-    },
-    {
-      "homeWinPercentage": 0.2936,
-      "tiePercentage": 0.0,
-      "playId": "401862836783"
-    },
-    {
-      "homeWinPercentage": 0.1413,
-      "tiePercentage": 0.0,
-      "playId": "401862836787"
-    },
-    {
-      "homeWinPercentage": 0.001,
-      "tiePercentage": 0.0,
-      "playId": "401862836790"
-    },
-    {
-      "homeWinPercentage": 0.001,
-      "tiePercentage": 0.0,
-      "playId": "401862836795"
-    },
-    {
-      "homeWinPercentage": 0.001,
-      "tiePercentage": 0.0,
-      "playId": "401862836801"
-    },
-    {
-      "homeWinPercentage": 0.0405,
-      "tiePercentage": 0.0,
-      "playId": "401862836799"
-    },
-    {
-      "homeWinPercentage": 0.0,
-      "tiePercentage": 0.0,
-      "playId": "401862836806"
-    },
-    {
-      "homeWinPercentage": 0.0,
-      "tiePercentage": 0.0,
-      "playId": "401862836804"
-    },
-    {
-      "homeWinPercentage": 0.0,
-      "tiePercentage": 0.0,
-      "playId": "401862836810"
-    }
-  ],
   "header": {
     "id": "401862836",
     "uid": "s:20~l:23~e:401862836",
@@ -27081,8 +27389,8 @@
                   "shortDisplayName": "OVER",
                   "description": "Overall Record",
                   "type": "total",
-                  "summary": "10-2",
-                  "displayValue": "10-2"
+                  "summary": "11-2",
+                  "displayValue": "11-2"
                 },
                 {
                   "id": "9",
@@ -27135,8 +27443,8 @@
                   "shortDisplayName": "OVER",
                   "description": "Overall Record",
                   "type": "total",
-                  "summary": "8-4",
-                  "displayValue": "8-4"
+                  "summary": "8-5",
+                  "displayValue": "8-5"
                 },
                 {
                   "id": "9",
@@ -27172,60 +27480,6 @@
                     "dark"
                   ],
                   "lastUpdated": "2026-01-05T21:17Z"
-                }
-              ]
-            },
-            {
-              "team": "Memphis",
-              "link": "https://www.espn.com/college-football/team/_/id/235/memphis-tigers",
-              "id": "235",
-              "uid": "s:20~l:23~t:235",
-              "stats": [
-                {
-                  "id": "0",
-                  "name": "overall",
-                  "abbreviation": "overall",
-                  "displayName": "Overall",
-                  "shortDisplayName": "OVER",
-                  "description": "Overall Record",
-                  "type": "total",
-                  "summary": "8-4",
-                  "displayValue": "8-4"
-                },
-                {
-                  "id": "9",
-                  "name": "vs. Conf.",
-                  "abbreviation": "CONF",
-                  "displayName": "vs. Conference",
-                  "shortDisplayName": "CONF",
-                  "description": "Conference Record",
-                  "type": "vsconf",
-                  "summary": "5-3",
-                  "displayValue": "5-3"
-                }
-              ],
-              "logo": [
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "default"
-                  ],
-                  "lastUpdated": "2026-07-01T04:35Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/235.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "dark"
-                  ],
-                  "lastUpdated": "2026-07-01T04:34Z"
                 }
               ]
             },
@@ -27280,6 +27534,60 @@
                     "dark"
                   ],
                   "lastUpdated": "2025-12-23T22:08Z"
+                }
+              ]
+            },
+            {
+              "team": "Memphis",
+              "link": "https://www.espn.com/college-football/team/_/id/235/memphis-tigers",
+              "id": "235",
+              "uid": "s:20~l:23~t:235",
+              "stats": [
+                {
+                  "id": "0",
+                  "name": "overall",
+                  "abbreviation": "overall",
+                  "displayName": "Overall",
+                  "shortDisplayName": "OVER",
+                  "description": "Overall Record",
+                  "type": "total",
+                  "summary": "8-4",
+                  "displayValue": "8-4"
+                },
+                {
+                  "id": "9",
+                  "name": "vs. Conf.",
+                  "abbreviation": "CONF",
+                  "displayName": "vs. Conference",
+                  "shortDisplayName": "CONF",
+                  "description": "Conference Record",
+                  "type": "vsconf",
+                  "summary": "5-3",
+                  "displayValue": "5-3"
+                }
+              ],
+              "logo": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2026-07-01T04:35Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/235.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2026-07-01T04:34Z"
                 }
               ]
             },
@@ -27392,114 +27700,6 @@
               ]
             },
             {
-              "team": "UAB",
-              "link": "https://www.espn.com/college-football/team/_/id/5/uab-blazers",
-              "id": "5",
-              "uid": "s:20~l:23~t:5",
-              "stats": [
-                {
-                  "id": "0",
-                  "name": "overall",
-                  "abbreviation": "overall",
-                  "displayName": "Overall",
-                  "shortDisplayName": "OVER",
-                  "description": "Overall Record",
-                  "type": "total",
-                  "summary": "6-6",
-                  "displayValue": "6-6"
-                },
-                {
-                  "id": "9",
-                  "name": "vs. Conf.",
-                  "abbreviation": "CONF",
-                  "displayName": "vs. Conference",
-                  "shortDisplayName": "CONF",
-                  "description": "Conference Record",
-                  "type": "vsconf",
-                  "summary": "4-4",
-                  "displayValue": "4-4"
-                }
-              ],
-              "logo": [
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "default"
-                  ],
-                  "lastUpdated": "2026-07-01T04:35Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/5.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "dark"
-                  ],
-                  "lastUpdated": "2026-07-01T04:34Z"
-                }
-              ]
-            },
-            {
-              "team": "Navy",
-              "link": "https://www.espn.com/college-football/team/_/id/2426/navy-midshipmen",
-              "id": "2426",
-              "uid": "s:20~l:23~t:2426",
-              "stats": [
-                {
-                  "id": "0",
-                  "name": "overall",
-                  "abbreviation": "overall",
-                  "displayName": "Overall",
-                  "shortDisplayName": "OVER",
-                  "description": "Overall Record",
-                  "type": "total",
-                  "summary": "5-6",
-                  "displayValue": "5-6"
-                },
-                {
-                  "id": "9",
-                  "name": "vs. Conf.",
-                  "abbreviation": "CONF",
-                  "displayName": "vs. Conference",
-                  "shortDisplayName": "CONF",
-                  "description": "Conference Record",
-                  "type": "vsconf",
-                  "summary": "4-4",
-                  "displayValue": "4-4"
-                }
-              ],
-              "logo": [
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "default"
-                  ],
-                  "lastUpdated": "2025-12-23T22:08Z"
-                },
-                {
-                  "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2426.png",
-                  "width": 500,
-                  "height": 500,
-                  "alt": "",
-                  "rel": [
-                    "full",
-                    "dark"
-                  ],
-                  "lastUpdated": "2025-12-23T22:08Z"
-                }
-              ]
-            },
-            {
               "team": "Tulsa",
               "link": "https://www.espn.com/college-football/team/_/id/202/tulsa-golden-hurricane",
               "id": "202",
@@ -27596,6 +27796,114 @@
                 },
                 {
                   "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2655.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2025-12-23T22:08Z"
+                }
+              ]
+            },
+            {
+              "team": "UAB",
+              "link": "https://www.espn.com/college-football/team/_/id/5/uab-blazers",
+              "id": "5",
+              "uid": "s:20~l:23~t:5",
+              "stats": [
+                {
+                  "id": "0",
+                  "name": "overall",
+                  "abbreviation": "overall",
+                  "displayName": "Overall",
+                  "shortDisplayName": "OVER",
+                  "description": "Overall Record",
+                  "type": "total",
+                  "summary": "6-6",
+                  "displayValue": "6-6"
+                },
+                {
+                  "id": "9",
+                  "name": "vs. Conf.",
+                  "abbreviation": "CONF",
+                  "displayName": "vs. Conference",
+                  "shortDisplayName": "CONF",
+                  "description": "Conference Record",
+                  "type": "vsconf",
+                  "summary": "4-4",
+                  "displayValue": "4-4"
+                }
+              ],
+              "logo": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2026-07-01T04:35Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/5.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2026-07-01T04:34Z"
+                }
+              ]
+            },
+            {
+              "team": "Navy",
+              "link": "https://www.espn.com/college-football/team/_/id/2426/navy-midshipmen",
+              "id": "2426",
+              "uid": "s:20~l:23~t:2426",
+              "stats": [
+                {
+                  "id": "0",
+                  "name": "overall",
+                  "abbreviation": "overall",
+                  "displayName": "Overall",
+                  "shortDisplayName": "OVER",
+                  "description": "Overall Record",
+                  "type": "total",
+                  "summary": "5-6",
+                  "displayValue": "5-6"
+                },
+                {
+                  "id": "9",
+                  "name": "vs. Conf.",
+                  "abbreviation": "CONF",
+                  "displayName": "vs. Conference",
+                  "shortDisplayName": "CONF",
+                  "description": "Conference Record",
+                  "type": "vsconf",
+                  "summary": "4-4",
+                  "displayValue": "4-4"
+                }
+              ],
+              "logo": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2025-12-23T22:08Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2426.png",
                   "width": 500,
                   "height": 500,
                   "alt": "",
